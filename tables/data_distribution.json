@@ -1,0 +1,155 @@
+{
+  "note": "",
+  "rows": [
+    {
+      "split": "train_raw",
+      "class_name": "crazing",
+      "count": 323
+    },
+    {
+      "split": "train_raw",
+      "class_name": "inclusion",
+      "count": 323
+    },
+    {
+      "split": "train_raw",
+      "class_name": "patches",
+      "count": 323
+    },
+    {
+      "split": "train_raw",
+      "class_name": "pitted_surface",
+      "count": 323
+    },
+    {
+      "split": "train_raw",
+      "class_name": "rolled-in_scale",
+      "count": 323
+    },
+    {
+      "split": "train_raw",
+      "class_name": "scratches",
+      "count": 323
+    },
+    {
+      "split": "train_aug",
+      "class_name": "crazing",
+      "count": 1100
+    },
+    {
+      "split": "train_aug",
+      "class_name": "inclusion",
+      "count": 1100
+    },
+    {
+      "split": "train_aug",
+      "class_name": "patches",
+      "count": 1100
+    },
+    {
+      "split": "train_aug",
+      "class_name": "pitted_surface",
+      "count": 1100
+    },
+    {
+      "split": "train_aug",
+      "class_name": "rolled-in_scale",
+      "count": 1100
+    },
+    {
+      "split": "train_aug",
+      "class_name": "scratches",
+      "count": 1100
+    },
+    {
+      "split": "val",
+      "class_name": "crazing",
+      "count": 57
+    },
+    {
+      "split": "val",
+      "class_name": "inclusion",
+      "count": 57
+    },
+    {
+      "split": "val",
+      "class_name": "patches",
+      "count": 57
+    },
+    {
+      "split": "val",
+      "class_name": "pitted_surface",
+      "count": 57
+    },
+    {
+      "split": "val",
+      "class_name": "rolled-in_scale",
+      "count": 57
+    },
+    {
+      "split": "val",
+      "class_name": "scratches",
+      "count": 57
+    },
+    {
+      "split": "test_neu_clean",
+      "class_name": "crazing",
+      "count": 60
+    },
+    {
+      "split": "test_neu_clean",
+      "class_name": "inclusion",
+      "count": 60
+    },
+    {
+      "split": "test_neu_clean",
+      "class_name": "patches",
+      "count": 60
+    },
+    {
+      "split": "test_neu_clean",
+      "class_name": "pitted_surface",
+      "count": 60
+    },
+    {
+      "split": "test_neu_clean",
+      "class_name": "rolled-in_scale",
+      "count": 60
+    },
+    {
+      "split": "test_neu_clean",
+      "class_name": "scratches",
+      "count": 60
+    },
+    {
+      "split": "test_enriched",
+      "class_name": "crazing",
+      "count": 35
+    },
+    {
+      "split": "test_enriched",
+      "class_name": "inclusion",
+      "count": 35
+    },
+    {
+      "split": "test_enriched",
+      "class_name": "patches",
+      "count": 35
+    },
+    {
+      "split": "test_enriched",
+      "class_name": "pitted_surface",
+      "count": 35
+    },
+    {
+      "split": "test_enriched",
+      "class_name": "rolled-in_scale",
+      "count": 35
+    },
+    {
+      "split": "test_enriched",
+      "class_name": "scratches",
+      "count": 35
+    }
+  ]
+}

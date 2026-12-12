@@ -1,0 +1,41 @@
+{
+  "note": "",
+  "rows": [
+    {
+      "seed": 123,
+      "class_name": "crazing",
+      "roc_auc": 1.0,
+      "average_precision": 1.0
+    },
+    {
+      "seed": 123,
+      "class_name": "inclusion",
+      "roc_auc": 1.0,
+      "average_precision": 1.0
+    },
+    {
+      "seed": 123,
+      "class_name": "patches",
+      "roc_auc": 1.0,
+      "average_precision": 1.0
+    },
+    {
+      "seed": 123,
+      "class_name": "pitted_surface",
+      "roc_auc": 1.0,
+      "average_precision": 1.0
+    },
+    {
+      "seed": 123,
+      "class_name": "rolled-in_scale",
+      "roc_auc": 1.0,
+      "average_precision": 1.0
+    },
+    {
+      "seed": 123,
+      "class_name": "scratches",
+      "roc_auc": 1.0,
+      "average_precision": 1.0
+    }
+  ]
+}

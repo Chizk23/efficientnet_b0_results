@@ -1,0 +1,270 @@
+{
+  "schema_version": "1.0",
+  "created_utc": "2026-11-25T20:04:42Z",
+  "seed": 42,
+  "class_names": [
+    "crazing",
+    "inclusion",
+    "patches",
+    "pitted_surface",
+    "rolled-in_scale",
+    "scratches"
+  ],
+  "raw_source_counts": {
+    "neu_det": {
+      "crazing": 300,
+      "inclusion": 300,
+      "patches": 300,
+      "pitted_surface": 300,
+      "rolled-in_scale": 300,
+      "scratches": 300
+    },
+    "severstal": {
+      "crazing": 175,
+      "inclusion": 0,
+      "patches": 175,
+      "pitted_surface": 175,
+      "rolled-in_scale": 0,
+      "scratches": 175
+    },
+    "xsdd": {
+      "crazing": 0,
+      "inclusion": 175,
+      "patches": 0,
+      "pitted_surface": 0,
+      "rolled-in_scale": 175,
+      "scratches": 0
+    }
+  },
+  "splits": {
+    "test_neu_clean": {
+      "total": 360,
+      "unique_origin_ids": 360,
+      "by_class": {
+        "crazing": 60,
+        "inclusion": 60,
+        "patches": 60,
+        "pitted_surface": 60,
+        "rolled-in_scale": 60,
+        "scratches": 60
+      },
+      "by_source": {
+        "neu_det": 360
+      }
+    },
+    "test_enriched": {
+      "total": 210,
+      "unique_origin_ids": 210,
+      "by_class": {
+        "crazing": 35,
+        "inclusion": 35,
+        "patches": 35,
+        "pitted_surface": 35,
+        "rolled-in_scale": 35,
+        "scratches": 35
+      },
+      "by_source": {
+        "severstal": 140,
+        "xsdd": 70
+      }
+    },
+    "val": {
+      "total": 342,
+      "unique_origin_ids": 342,
+      "by_class": {
+        "crazing": 57,
+        "inclusion": 57,
+        "patches": 57,
+        "pitted_surface": 57,
+        "rolled-in_scale": 57,
+        "scratches": 57
+      },
+      "by_source": {
+        "neu_det": 216,
+        "severstal": 84,
+        "xsdd": 42
+      }
+    },
+    "train_raw": {
+      "total": 1938,
+      "unique_origin_ids": 1938,
+      "by_class": {
+        "crazing": 323,
+        "inclusion": 323,
+        "patches": 323,
+        "pitted_surface": 323,
+        "rolled-in_scale": 323,
+        "scratches": 323
+      },
+      "by_source": {
+        "neu_det": 1224,
+        "severstal": 476,
+        "xsdd": 238
+      }
+    },
+    "train_neu_raw": {
+      "total": 1224,
+      "unique_origin_ids": 1224,
+      "by_class": {
+        "crazing": 204,
+        "inclusion": 204,
+        "patches": 204,
+        "pitted_surface": 204,
+        "rolled-in_scale": 204,
+        "scratches": 204
+      },
+      "by_source": {
+        "neu_det": 1224
+      }
+    },
+    "train_aug": {
+      "total": 6600,
+      "unique_origin_ids": 1938,
+      "by_class": {
+        "crazing": 1100,
+        "inclusion": 1100,
+        "patches": 1100,
+        "pitted_surface": 1100,
+        "rolled-in_scale": 1100,
+        "scratches": 1100
+      },
+      "by_source": {
+        "neu_det": 4168,
+        "severstal": 1622,
+        "xsdd": 810
+      }
+    },
+    "train_neu_aug": {
+      "total": 4500,
+      "unique_origin_ids": 1224,
+      "by_class": {
+        "crazing": 750,
+        "inclusion": 750,
+        "patches": 750,
+        "pitted_surface": 750,
+        "rolled-in_scale": 750,
+        "scratches": 750
+      },
+      "by_source": {
+        "neu_det": 4500
+      }
+    },
+    "test_blur_7px": {
+      "total": 360,
+      "unique_origin_ids": 360,
+      "by_class": {
+        "crazing": 60,
+        "inclusion": 60,
+        "patches": 60,
+        "pitted_surface": 60,
+        "rolled-in_scale": 60,
+        "scratches": 60
+      },
+      "by_source": {
+        "neu_det": 360
+      }
+    },
+    "test_blur_11px": {
+      "total": 360,
+      "unique_origin_ids": 360,
+      "by_class": {
+        "crazing": 60,
+        "inclusion": 60,
+        "patches": 60,
+        "pitted_surface": 60,
+        "rolled-in_scale": 60,
+        "scratches": 60
+      },
+      "by_source": {
+        "neu_det": 360
+      }
+    },
+    "test_blur": {
+      "total": 720,
+      "unique_origin_ids": 360,
+      "by_class": {
+        "crazing": 120,
+        "inclusion": 120,
+        "patches": 120,
+        "pitted_surface": 120,
+        "rolled-in_scale": 120,
+        "scratches": 120
+      },
+      "by_source": {
+        "neu_det": 720
+      }
+    },
+    "test_glare": {
+      "total": 360,
+      "unique_origin_ids": 360,
+      "by_class": {
+        "crazing": 60,
+        "inclusion": 60,
+        "patches": 60,
+        "pitted_surface": 60,
+        "rolled-in_scale": 60,
+        "scratches": 60
+      },
+      "by_source": {
+        "neu_det": 360
+      }
+    }
+  },
+  "files": {
+    "data/processed/manifests/test_enriched.csv": {
+      "sha256": "eb766a72dfc7b61a6b50a50c4495e756e034fcb8cf4144b8671b67ece9db30bd",
+      "rows": 210,
+      "bytes": 20974
+    },
+    "data/processed/manifests/test_neu_clean.csv": {
+      "sha256": "da4f8cf8b867d1683094846e3f71df086ae85857034545a967ef4088e70a4f3f",
+      "rows": 360,
+      "bytes": 40612
+    },
+    "data/processed/manifests/train_aug.csv": {
+      "sha256": "12df10bf2fed6b3575565ae964a00bcc68e1d941b67227035a1fa26f1cd4bb3a",
+      "rows": 6600,
+      "bytes": 778144
+    },
+    "data/processed/manifests/train_neu_aug.csv": {
+      "sha256": "b1cd3380c5ba3f5e64e7afb57814f434bc927523c51e08e6e0a50f1463f43165",
+      "rows": 4500,
+      "bytes": 553954
+    },
+    "data/processed/manifests/train_neu_raw.csv": {
+      "sha256": "26e6715584e834b94f31b30d9bed102cfbf0b911a0609b2e628e9e1a7e9d1984",
+      "rows": 1224,
+      "bytes": 137956
+    },
+    "data/processed/manifests/train_raw.csv": {
+      "sha256": "bdb56fc3df49fb5af075792f4b83a3954496c3332d4a7eab131094c0b9e9099f",
+      "rows": 1938,
+      "bytes": 209106
+    },
+    "data/processed/manifests/val.csv": {
+      "sha256": "9a6598ff107e948bcf519205c58b1b8f772f8db14724220e18a76f3378959a93",
+      "rows": 342,
+      "bytes": 36934
+    },
+    "data/stress_test/test_blur.csv": {
+      "sha256": "ce1a78f9b564348a921ba8c52ce3b5ac14753fbea212f89c51ebdfdd59e36a1e",
+      "rows": 720,
+      "bytes": 92236
+    },
+    "data/stress_test/test_blur_11px.csv": {
+      "sha256": "df8a9a5c43896937fd8bf5d4de8d8e888b6f7846158f6dbf0e45c940fd9983e7",
+      "rows": 360,
+      "bytes": 46696
+    },
+    "data/stress_test/test_blur_7px.csv": {
+      "sha256": "0076c172c4d17164bf3d950bbad97717c1829c98dee09c4f6036ab059e2ffaf1",
+      "rows": 360,
+      "bytes": 45616
+    },
+    "data/stress_test/test_glare.csv": {
+      "sha256": "200885c86ac582928c6aae194e1d7b5eb054ed96bace9e9516d18ec2939a5c9e",
+      "rows": 360,
+      "bytes": 44552
+    }
+  }
+}

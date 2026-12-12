@@ -1,0 +1,604 @@
+{
+  "table": "Table 2: Main 3-Model Comparison (Mean +/- Std across Seeds 42, 123, 2026)",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "rows": [
+    {
+      "model": "MobileNetV2 (Baseline)",
+      "model_key": "mobilenetv2",
+      "num_seeds": 3,
+      "params_m": 2.2316,
+      "flops_g": 0.3263,
+      "file_size_mb": 8.74,
+      "gpu_latency_ms": 12.401,
+      "gpu_latency_std_ms": 1.111,
+      "gpu_fps": 81.1,
+      "gpu_fps_std": 7.0,
+      "cpu_latency_ms": 39.645,
+      "cpu_latency_std_ms": 2.926,
+      "cpu_fps": 25.3,
+      "cpu_fps_std": 1.9,
+      "val_acc_mean": 97.27,
+      "val_acc_std": 0.61,
+      "val_f1_mean": 97.27,
+      "val_f1_std": 0.61,
+      "neu_clean_acc_mean": 98.43,
+      "neu_clean_acc_std": 1.53,
+      "neu_clean_f1_mean": 98.44,
+      "neu_clean_f1_std": 1.5,
+      "enriched_acc_mean": 87.62,
+      "enriched_acc_std": 2.08,
+      "enriched_f1_mean": 87.5,
+      "enriched_f1_std": 2.23,
+      "blur_acc_mean": 63.7,
+      "blur_acc_std": 7.37,
+      "blur_f1_mean": 58.44,
+      "blur_f1_std": 8.29,
+      "glare_acc_mean": 97.59,
+      "glare_acc_std": 1.28,
+      "glare_f1_mean": 97.6,
+      "glare_f1_std": 1.27,
+      "per_seed": [
+        {
+          "seed": 42,
+          "best_epoch": 78,
+          "gpu_latency_ms": 13.639,
+          "gpu_fps": 73.3,
+          "cpu_latency_ms": 42.319,
+          "cpu_fps": 23.6,
+          "val_acc": 97.95,
+          "neu_clean_acc": 99.17,
+          "enriched_acc": 90.0,
+          "blur_acc": 63.33,
+          "glare_acc": 98.33,
+          "val_f1": 97.95,
+          "neu_clean_f1": 99.17,
+          "enriched_f1": 90.05,
+          "blur_f1": 58.47,
+          "glare_f1": 98.34
+        },
+        {
+          "seed": 123,
+          "best_epoch": 16,
+          "gpu_latency_ms": 12.075,
+          "gpu_fps": 82.8,
+          "cpu_latency_ms": 40.099,
+          "cpu_fps": 24.9,
+          "val_acc": 96.78,
+          "neu_clean_acc": 96.67,
+          "enriched_acc": 86.19,
+          "blur_acc": 56.53,
+          "glare_acc": 96.11,
+          "val_f1": 96.78,
+          "neu_clean_f1": 96.72,
+          "enriched_f1": 85.91,
+          "blur_f1": 50.13,
+          "glare_f1": 96.13
+        },
+        {
+          "seed": 2026,
+          "best_epoch": 53,
+          "gpu_latency_ms": 11.49,
+          "gpu_fps": 87.0,
+          "cpu_latency_ms": 36.519,
+          "cpu_fps": 27.4,
+          "val_acc": 97.08,
+          "neu_clean_acc": 99.44,
+          "enriched_acc": 86.67,
+          "blur_acc": 71.25,
+          "glare_acc": 98.33,
+          "val_f1": 97.08,
+          "neu_clean_f1": 99.44,
+          "enriched_f1": 86.54,
+          "blur_f1": 66.71,
+          "glare_f1": 98.33
+        }
+      ],
+      "per_class_f1": {
+        "test_neu_clean": {
+          "crazing": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "inclusion": {
+            "mean": 95.58,
+            "std": 4.06
+          },
+          "patches": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "pitted_surface": {
+            "mean": 97.07,
+            "std": 3.65
+          },
+          "rolled-in_scale": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "scratches": {
+            "mean": 98.01,
+            "std": 1.34
+          }
+        },
+        "test_enriched": {
+          "crazing": {
+            "mean": 90.86,
+            "std": 1.2
+          },
+          "inclusion": {
+            "mean": 97.17,
+            "std": 0.05
+          },
+          "patches": {
+            "mean": 83.73,
+            "std": 6.45
+          },
+          "pitted_surface": {
+            "mean": 80.13,
+            "std": 2.99
+          },
+          "rolled-in_scale": {
+            "mean": 95.79,
+            "std": 1.35
+          },
+          "scratches": {
+            "mean": 77.32,
+            "std": 2.82
+          }
+        },
+        "test_blur": {
+          "crazing": {
+            "mean": 0.55,
+            "std": 0.95
+          },
+          "inclusion": {
+            "mean": 69.96,
+            "std": 15.08
+          },
+          "patches": {
+            "mean": 65.47,
+            "std": 11.68
+          },
+          "pitted_surface": {
+            "mean": 51.94,
+            "std": 16.75
+          },
+          "rolled-in_scale": {
+            "mean": 67.67,
+            "std": 11.13
+          },
+          "scratches": {
+            "mean": 95.03,
+            "std": 2.1
+          }
+        },
+        "test_glare": {
+          "crazing": {
+            "mean": 99.17,
+            "std": 0.0
+          },
+          "inclusion": {
+            "mean": 95.33,
+            "std": 3.9
+          },
+          "patches": {
+            "mean": 97.73,
+            "std": 1.02
+          },
+          "pitted_surface": {
+            "mean": 95.05,
+            "std": 3.61
+          },
+          "rolled-in_scale": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "scratches": {
+            "mean": 98.3,
+            "std": 0.87
+          }
+        }
+      }
+    },
+    {
+      "model": "CBAM-MobileNetV2 (Reference)",
+      "model_key": "cbam_mobilenetv2",
+      "num_seeds": 3,
+      "params_m": 2.2612,
+      "flops_g": 0.3269,
+      "file_size_mb": 8.87,
+      "gpu_latency_ms": 26.484,
+      "gpu_latency_std_ms": 0.644,
+      "gpu_fps": 37.8,
+      "gpu_fps_std": 0.9,
+      "cpu_latency_ms": 49.679,
+      "cpu_latency_std_ms": 2.454,
+      "cpu_fps": 20.2,
+      "cpu_fps_std": 1.0,
+      "val_acc_mean": 96.0,
+      "val_acc_std": 0.17,
+      "val_f1_mean": 96.0,
+      "val_f1_std": 0.17,
+      "neu_clean_acc_mean": 98.8,
+      "neu_clean_acc_std": 0.64,
+      "neu_clean_f1_mean": 98.79,
+      "neu_clean_f1_std": 0.65,
+      "enriched_acc_mean": 84.6,
+      "enriched_acc_std": 1.53,
+      "enriched_f1_mean": 84.57,
+      "enriched_f1_std": 1.38,
+      "blur_acc_mean": 67.08,
+      "blur_acc_std": 9.77,
+      "blur_f1_mean": 62.16,
+      "blur_f1_std": 10.68,
+      "glare_acc_mean": 95.56,
+      "glare_acc_std": 2.74,
+      "glare_f1_mean": 95.58,
+      "glare_f1_std": 2.71,
+      "per_seed": [
+        {
+          "seed": 42,
+          "best_epoch": 65,
+          "gpu_latency_ms": 26.706,
+          "gpu_fps": 37.4,
+          "cpu_latency_ms": 48.923,
+          "cpu_fps": 20.4,
+          "val_acc": 95.91,
+          "neu_clean_acc": 98.06,
+          "enriched_acc": 85.24,
+          "blur_acc": 70.28,
+          "glare_acc": 96.39,
+          "val_f1": 95.91,
+          "neu_clean_f1": 98.05,
+          "enriched_f1": 85.14,
+          "blur_f1": 64.58,
+          "glare_f1": 96.43
+        },
+        {
+          "seed": 123,
+          "best_epoch": 49,
+          "gpu_latency_ms": 26.988,
+          "gpu_fps": 37.1,
+          "cpu_latency_ms": 47.692,
+          "cpu_fps": 21.0,
+          "val_acc": 95.91,
+          "neu_clean_acc": 99.17,
+          "enriched_acc": 82.86,
+          "blur_acc": 74.86,
+          "glare_acc": 92.5,
+          "val_f1": 95.9,
+          "neu_clean_f1": 99.16,
+          "enriched_f1": 82.99,
+          "blur_f1": 71.43,
+          "glare_f1": 92.55
+        },
+        {
+          "seed": 2026,
+          "best_epoch": 80,
+          "gpu_latency_ms": 25.758,
+          "gpu_fps": 38.8,
+          "cpu_latency_ms": 52.423,
+          "cpu_fps": 19.1,
+          "val_acc": 96.2,
+          "neu_clean_acc": 99.17,
+          "enriched_acc": 85.71,
+          "blur_acc": 56.11,
+          "glare_acc": 97.78,
+          "val_f1": 96.2,
+          "neu_clean_f1": 99.17,
+          "enriched_f1": 85.57,
+          "blur_f1": 50.48,
+          "glare_f1": 97.77
+        }
+      ],
+      "per_class_f1": {
+        "test_neu_clean": {
+          "crazing": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "inclusion": {
+            "mean": 97.19,
+            "std": 1.33
+          },
+          "patches": {
+            "mean": 99.72,
+            "std": 0.48
+          },
+          "pitted_surface": {
+            "mean": 97.48,
+            "std": 0.82
+          },
+          "rolled-in_scale": {
+            "mean": 99.19,
+            "std": 1.41
+          },
+          "scratches": {
+            "mean": 99.17,
+            "std": 0.83
+          }
+        },
+        "test_enriched": {
+          "crazing": {
+            "mean": 90.07,
+            "std": 2.74
+          },
+          "inclusion": {
+            "mean": 95.12,
+            "std": 1.76
+          },
+          "patches": {
+            "mean": 82.29,
+            "std": 3.07
+          },
+          "pitted_surface": {
+            "mean": 73.8,
+            "std": 1.73
+          },
+          "rolled-in_scale": {
+            "mean": 97.21,
+            "std": 1.35
+          },
+          "scratches": {
+            "mean": 68.91,
+            "std": 3.11
+          }
+        },
+        "test_blur": {
+          "crazing": {
+            "mean": 9.37,
+            "std": 13.48
+          },
+          "inclusion": {
+            "mean": 73.37,
+            "std": 6.49
+          },
+          "patches": {
+            "mean": 72.97,
+            "std": 27.84
+          },
+          "pitted_surface": {
+            "mean": 60.51,
+            "std": 14.11
+          },
+          "rolled-in_scale": {
+            "mean": 65.61,
+            "std": 6.35
+          },
+          "scratches": {
+            "mean": 91.16,
+            "std": 2.15
+          }
+        },
+        "test_glare": {
+          "crazing": {
+            "mean": 95.09,
+            "std": 5.03
+          },
+          "inclusion": {
+            "mean": 95.18,
+            "std": 1.32
+          },
+          "patches": {
+            "mean": 95.18,
+            "std": 2.38
+          },
+          "pitted_surface": {
+            "mean": 92.75,
+            "std": 4.51
+          },
+          "rolled-in_scale": {
+            "mean": 98.55,
+            "std": 2.51
+          },
+          "scratches": {
+            "mean": 96.76,
+            "std": 1.59
+          }
+        }
+      }
+    },
+    {
+      "model": "CA-MS-MobileNetV2 (Proposed)",
+      "model_key": "ca_ms_mobilenetv2",
+      "num_seeds": 3,
+      "params_m": 2.6118,
+      "flops_g": 0.3375,
+      "file_size_mb": 10.25,
+      "gpu_latency_ms": 21.865,
+      "gpu_latency_std_ms": 2.225,
+      "gpu_fps": 46.0,
+      "gpu_fps_std": 4.4,
+      "cpu_latency_ms": 52.81,
+      "cpu_latency_std_ms": 6.216,
+      "cpu_fps": 19.1,
+      "cpu_fps_std": 2.1,
+      "val_acc_mean": 96.88,
+      "val_acc_std": 0.17,
+      "val_f1_mean": 96.88,
+      "val_f1_std": 0.17,
+      "neu_clean_acc_mean": 99.44,
+      "neu_clean_acc_std": 0.28,
+      "neu_clean_f1_mean": 99.45,
+      "neu_clean_f1_std": 0.28,
+      "enriched_acc_mean": 87.78,
+      "enriched_acc_std": 2.91,
+      "enriched_f1_mean": 87.75,
+      "enriched_f1_std": 2.96,
+      "blur_acc_mean": 67.18,
+      "blur_acc_std": 0.32,
+      "blur_f1_mean": 62.01,
+      "blur_f1_std": 1.18,
+      "glare_acc_mean": 98.52,
+      "glare_acc_std": 0.7,
+      "glare_f1_mean": 98.52,
+      "glare_f1_std": 0.7,
+      "per_seed": [
+        {
+          "seed": 42,
+          "best_epoch": 50,
+          "gpu_latency_ms": 24.428,
+          "gpu_fps": 40.9,
+          "cpu_latency_ms": 59.773,
+          "cpu_fps": 16.7,
+          "val_acc": 97.08,
+          "neu_clean_acc": 99.17,
+          "enriched_acc": 85.24,
+          "blur_acc": 67.36,
+          "glare_acc": 97.78,
+          "val_f1": 97.08,
+          "neu_clean_f1": 99.17,
+          "enriched_f1": 85.09,
+          "blur_f1": 63.16,
+          "glare_f1": 97.77
+        },
+        {
+          "seed": 123,
+          "best_epoch": 49,
+          "gpu_latency_ms": 20.423,
+          "gpu_fps": 49.0,
+          "cpu_latency_ms": 50.836,
+          "cpu_fps": 19.7,
+          "val_acc": 96.78,
+          "neu_clean_acc": 99.72,
+          "enriched_acc": 87.14,
+          "blur_acc": 66.81,
+          "glare_acc": 99.17,
+          "val_f1": 96.79,
+          "neu_clean_f1": 99.72,
+          "enriched_f1": 87.22,
+          "blur_f1": 62.06,
+          "glare_f1": 99.17
+        },
+        {
+          "seed": 2026,
+          "best_epoch": 73,
+          "gpu_latency_ms": 20.745,
+          "gpu_fps": 48.2,
+          "cpu_latency_ms": 47.821,
+          "cpu_fps": 20.9,
+          "val_acc": 96.78,
+          "neu_clean_acc": 99.44,
+          "enriched_acc": 90.95,
+          "blur_acc": 67.36,
+          "glare_acc": 98.61,
+          "val_f1": 96.78,
+          "neu_clean_f1": 99.44,
+          "enriched_f1": 90.94,
+          "blur_f1": 60.8,
+          "glare_f1": 98.62
+        }
+      ],
+      "per_class_f1": {
+        "test_neu_clean": {
+          "crazing": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "inclusion": {
+            "mean": 98.63,
+            "std": 1.25
+          },
+          "patches": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "pitted_surface": {
+            "mean": 98.88,
+            "std": 0.5
+          },
+          "rolled-in_scale": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "scratches": {
+            "mean": 99.16,
+            "std": 0.0
+          }
+        },
+        "test_enriched": {
+          "crazing": {
+            "mean": 93.95,
+            "std": 3.38
+          },
+          "inclusion": {
+            "mean": 97.56,
+            "std": 0.86
+          },
+          "patches": {
+            "mean": 83.22,
+            "std": 5.76
+          },
+          "pitted_surface": {
+            "mean": 81.27,
+            "std": 3.22
+          },
+          "rolled-in_scale": {
+            "mean": 96.78,
+            "std": 0.77
+          },
+          "scratches": {
+            "mean": 73.73,
+            "std": 7.51
+          }
+        },
+        "test_blur": {
+          "crazing": {
+            "mean": 1.63,
+            "std": 2.82
+          },
+          "inclusion": {
+            "mean": 72.7,
+            "std": 5.47
+          },
+          "patches": {
+            "mean": 70.57,
+            "std": 16.48
+          },
+          "pitted_surface": {
+            "mean": 65.68,
+            "std": 7.5
+          },
+          "rolled-in_scale": {
+            "mean": 65.67,
+            "std": 11.67
+          },
+          "scratches": {
+            "mean": 95.8,
+            "std": 1.15
+          }
+        },
+        "test_glare": {
+          "crazing": {
+            "mean": 98.9,
+            "std": 0.47
+          },
+          "inclusion": {
+            "mean": 98.09,
+            "std": 1.7
+          },
+          "patches": {
+            "mean": 98.01,
+            "std": 1.33
+          },
+          "pitted_surface": {
+            "mean": 96.95,
+            "std": 1.74
+          },
+          "rolled-in_scale": {
+            "mean": 99.72,
+            "std": 0.49
+          },
+          "scratches": {
+            "mean": 99.44,
+            "std": 0.49
+          }
+        }
+      }
+    }
+  ]
+}

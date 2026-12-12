@@ -1,0 +1,10 @@
+{
+  "source": "https://github.com/codebypython/vision-attention-ml/releases/tag/v1.0.0",
+  "asset": "roi224-v1.0.0.zip",
+  "bytes": 79932136,
+  "sha256": "4e60994c52ab705aeecef66f155fba59148763d741621f993f6ff45a3f47237d",
+  "roi_images": 2850,
+  "augmented_images_in_zip": 0,
+  "split_policy": "Official immutable manifests; augmentation reconstructed from aug_tag; no re-splitting",
+  "checked_date": "2026-12-12"
+}
