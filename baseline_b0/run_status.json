@@ -1,0 +1,18 @@
+{
+  "state": "COMPLETE",
+  "planned_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "evaluated_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "task": "train",
+  "official_data": true,
+  "training_history_complete": true,
+  "development_test": false,
+  "elapsed_seconds": 5836.460359507
+}

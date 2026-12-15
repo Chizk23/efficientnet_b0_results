@@ -5,78 +5,113 @@
       "seed": 123,
       "kind": "blur",
       "severity": 0,
-      "macro_f1": 99.16168448210178,
+      "macro_f1": 99.16429381670024,
       "accuracy": 99.16666666666667
     },
     {
       "seed": 123,
       "kind": "blur",
       "severity": 3,
-      "macro_f1": 98.3370995444531,
-      "accuracy": 98.33333333333333
+      "macro_f1": 99.16649301133702,
+      "accuracy": 99.16666666666667
     },
     {
       "seed": 123,
       "kind": "blur",
       "severity": 5,
-      "macro_f1": 76.17898684897688,
-      "accuracy": 81.94444444444444
+      "macro_f1": 98.31783714084317,
+      "accuracy": 98.33333333333333
     },
     {
       "seed": 123,
       "kind": "blur",
       "severity": 7,
-      "macro_f1": 68.45571450747836,
-      "accuracy": 73.61111111111111
+      "macro_f1": 97.17854507289746,
+      "accuracy": 97.22222222222221
     },
     {
       "seed": 123,
       "kind": "blur",
       "severity": 9,
-      "macro_f1": 58.92749421394042,
-      "accuracy": 64.16666666666667
+      "macro_f1": 95.85514930190898,
+      "accuracy": 95.83333333333334
     },
     {
       "seed": 123,
       "kind": "blur",
       "severity": 11,
-      "macro_f1": 49.76307178852667,
-      "accuracy": 55.00000000000001
+      "macro_f1": 90.73831054829412,
+      "accuracy": 90.83333333333333
     },
     {
       "seed": 123,
       "kind": "blur",
       "severity": 15,
-      "macro_f1": 27.41473467246916,
-      "accuracy": 32.5
+      "macro_f1": 81.56038515124973,
+      "accuracy": 82.77777777777777
     },
     {
       "seed": 123,
       "kind": "glare",
       "severity": 0,
-      "macro_f1": 99.16168448210178,
+      "macro_f1": 99.16429381670024,
       "accuracy": 99.16666666666667
     },
     {
       "seed": 123,
       "kind": "glare",
       "severity": 0.2,
-      "macro_f1": 99.16168448210178,
-      "accuracy": 99.16666666666667
+      "macro_f1": 97.74341310397607,
+      "accuracy": 97.77777777777777
     },
     {
       "seed": 123,
       "kind": "glare",
       "severity": 0.35,
-      "macro_f1": 95.79603250514297,
-      "accuracy": 95.83333333333334
+      "macro_f1": 90.49651237863692,
+      "accuracy": 90.83333333333333
     },
     {
       "seed": 123,
       "kind": "glare",
       "severity": 0.5,
-      "macro_f1": 80.03228773112124,
-      "accuracy": 81.38888888888889
+      "macro_f1": 75.30783965632071,
+      "accuracy": 76.66666666666667
+    },
+    {
+      "seed": 123,
+      "kind": "gauss",
+      "severity": 0,
+      "macro_f1": 99.16429381670024,
+      "accuracy": 99.16666666666667
+    },
+    {
+      "seed": 123,
+      "kind": "gauss",
+      "severity": 1,
+      "macro_f1": 99.44440586151816,
+      "accuracy": 99.44444444444444
+    },
+    {
+      "seed": 123,
+      "kind": "gauss",
+      "severity": 2,
+      "macro_f1": 98.6061289265462,
+      "accuracy": 98.61111111111111
+    },
+    {
+      "seed": 123,
+      "kind": "gauss",
+      "severity": 3,
+      "macro_f1": 98.61068266060813,
+      "accuracy": 98.61111111111111
+    },
+    {
+      "seed": 123,
+      "kind": "gauss",
+      "severity": 4,
+      "macro_f1": 97.20713833633886,
+      "accuracy": 97.22222222222221
     }
   ]
 }

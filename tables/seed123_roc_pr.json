@@ -10,8 +10,8 @@
     {
       "seed": 123,
       "class_name": "inclusion",
-      "roc_auc": 1.0,
-      "average_precision": 1.0
+      "roc_auc": 0.9998888888888889,
+      "average_precision": 0.9994489981785064
     },
     {
       "seed": 123,

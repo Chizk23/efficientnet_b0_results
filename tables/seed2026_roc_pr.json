@@ -10,8 +10,8 @@
     {
       "seed": 2026,
       "class_name": "inclusion",
-      "roc_auc": 0.9994444444444445,
-      "average_precision": 0.997279370286478
+      "roc_auc": 0.9996111111111111,
+      "average_precision": 0.9982070707070707
     },
     {
       "seed": 2026,
@@ -22,8 +22,8 @@
     {
       "seed": 2026,
       "class_name": "pitted_surface",
-      "roc_auc": 0.9998333333333334,
-      "average_precision": 0.9992063492063492
+      "roc_auc": 0.9996111111111111,
+      "average_precision": 0.9981107133580103
     },
     {
       "seed": 2026,
@@ -34,8 +34,8 @@
     {
       "seed": 2026,
       "class_name": "scratches",
-      "roc_auc": 0.9997777777777778,
-      "average_precision": 0.9989583333333333
+      "roc_auc": 0.9992777777777777,
+      "average_precision": 0.9962792358014164
     }
   ]
 }
