@@ -1,0 +1,96 @@
+{
+  "note": "Macro-F1 %. Prior rows are copied from earlier reports (not recomputed, not paired). Deltas are unpaired differences of means; with 3 seeds treat them as indicative, not significant.",
+  "rows": [
+    {
+      "split": "val",
+      "EfficientNet-B0_mean": 97.467,
+      "EfficientNet-B0_std": 0.452,
+      "MSF-EfficientNet-B0 (no aug)_mean": 97.566,
+      "MSF-EfficientNet-B0 (no aug)_std": 0.163,
+      "Gated-MSF-EfficientNet-B0_mean": 97.856,
+      "Gated-MSF-EfficientNet-B0_std": 0.446,
+      "MSF-EfficientNet-B0 (+BlurAug)_mean": 97.65925769423032,
+      "MSF-EfficientNet-B0 (+BlurAug)_std": 0.5054426587906021,
+      "delta_vs_MSF_pp": 0.09325769423031716,
+      "delta_vs_B0_pp": 0.1922576942303209
+    },
+    {
+      "split": "test_neu_clean",
+      "EfficientNet-B0_mean": 99.075,
+      "EfficientNet-B0_std": 0.422,
+      "MSF-EfficientNet-B0 (no aug)_mean": 98.61,
+      "MSF-EfficientNet-B0 (no aug)_std": 0.28,
+      "Gated-MSF-EfficientNet-B0_mean": 99.627,
+      "Gated-MSF-EfficientNet-B0_std": 0.646,
+      "MSF-EfficientNet-B0 (+BlurAug)_mean": 98.78882046089586,
+      "MSF-EfficientNet-B0 (+BlurAug)_std": 0.4341406800553509,
+      "delta_vs_MSF_pp": 0.17882046089586368,
+      "delta_vs_B0_pp": -0.28617953910413974
+    },
+    {
+      "split": "test_enriched",
+      "EfficientNet-B0_mean": 89.931,
+      "EfficientNet-B0_std": 1.445,
+      "MSF-EfficientNet-B0 (no aug)_mean": 87.475,
+      "MSF-EfficientNet-B0 (no aug)_std": 0.817,
+      "Gated-MSF-EfficientNet-B0_mean": 87.623,
+      "Gated-MSF-EfficientNet-B0_std": 1.692,
+      "MSF-EfficientNet-B0 (+BlurAug)_mean": 90.811759726942,
+      "MSF-EfficientNet-B0 (+BlurAug)_std": 1.3050473364923911,
+      "delta_vs_MSF_pp": 3.336759726942006,
+      "delta_vs_B0_pp": 0.8807597269420029
+    },
+    {
+      "split": "test_blur_7px",
+      "EfficientNet-B0_mean": 63.943,
+      "EfficientNet-B0_std": 5.208,
+      "MSF-EfficientNet-B0 (no aug)_mean": 70.169,
+      "MSF-EfficientNet-B0 (no aug)_std": 1.899,
+      "Gated-MSF-EfficientNet-B0_mean": 68.366,
+      "Gated-MSF-EfficientNet-B0_std": 8.589,
+      "MSF-EfficientNet-B0 (+BlurAug)_mean": 97.4775274017636,
+      "MSF-EfficientNet-B0 (+BlurAug)_std": 0.745003395757271,
+      "delta_vs_MSF_pp": 27.308527401763598,
+      "delta_vs_B0_pp": 33.5345274017636
+    },
+    {
+      "split": "test_blur_11px",
+      "EfficientNet-B0_mean": 42.738,
+      "EfficientNet-B0_std": 11.49,
+      "MSF-EfficientNet-B0 (no aug)_mean": 57.583,
+      "MSF-EfficientNet-B0 (no aug)_std": 2.666,
+      "Gated-MSF-EfficientNet-B0_mean": 42.116,
+      "Gated-MSF-EfficientNet-B0_std": 6.956,
+      "MSF-EfficientNet-B0 (+BlurAug)_mean": 91.23227995409724,
+      "MSF-EfficientNet-B0 (+BlurAug)_std": 1.3227788950129225,
+      "delta_vs_MSF_pp": 33.64927995409724,
+      "delta_vs_B0_pp": 48.49427995409724
+    },
+    {
+      "split": "test_glare",
+      "EfficientNet-B0_mean": 97.121,
+      "EfficientNet-B0_std": 1.147,
+      "MSF-EfficientNet-B0 (no aug)_mean": 94.755,
+      "MSF-EfficientNet-B0 (no aug)_std": 5.238,
+      "Gated-MSF-EfficientNet-B0_mean": 95.343,
+      "Gated-MSF-EfficientNet-B0_std": 1.186,
+      "MSF-EfficientNet-B0 (+BlurAug)_mean": 95.1577255584296,
+      "MSF-EfficientNet-B0 (+BlurAug)_std": 4.036732292157138,
+      "delta_vs_MSF_pp": 0.40272555842960855,
+      "delta_vs_B0_pp": -1.963274441570391
+    },
+    {
+      "split": "test_blur",
+      "EfficientNet-B0_mean": 54.103,
+      "EfficientNet-B0_std": 7.506,
+      "MSF-EfficientNet-B0 (no aug)_mean": 64.004,
+      "MSF-EfficientNet-B0 (no aug)_std": 2.276,
+      "Gated-MSF-EfficientNet-B0_mean": 56.229,
+      "Gated-MSF-EfficientNet-B0_std": 7.722,
+      "MSF-EfficientNet-B0 (+BlurAug)_mean": 94.39483030537885,
+      "MSF-EfficientNet-B0 (+BlurAug)_std": 0.4122136444296499,
+      "delta_vs_MSF_pp": 30.39083030537884,
+      "delta_vs_B0_pp": 40.291830305378845
+    }
+  ]
+}

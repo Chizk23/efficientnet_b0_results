@@ -1,0 +1,31 @@
+{
+  "note": "",
+  "rows": [
+    {
+      "model": "MSF-EfficientNet-B0 (+BlurAug)",
+      "model_key": "msf_efficientnet_b0_blurAug",
+      "num_seeds": 3,
+      "params_m": 4.221378,
+      "macs_g": 0.429125312,
+      "metrics_origin": "computed_this_run",
+      "hardware": "Tesla T4",
+      "planned_epochs": 80,
+      "training_history_complete": true,
+      "val_f1_mean": 97.65925769423033,
+      "val_f1_std": 0.5054426587906021,
+      "neu_clean_f1_mean": 98.78882046089586,
+      "neu_clean_f1_std": 0.4341406800553509,
+      "enriched_f1_mean": 90.811759726942,
+      "enriched_f1_std": 1.3050473364923911,
+      "blur_f1_mean": 94.39483030537883,
+      "blur_f1_std": 0.4122136444296499,
+      "glare_f1_mean": 95.1577255584296,
+      "glare_f1_std": 4.036732292157138,
+      "gpu_latency_ms": 8.21192657111169,
+      "cpu_latency_ms": 30.192610400002497,
+      "seeds": "42,123,2026",
+      "input_mode": "fusion_3ch",
+      "data_sha256": "d417f645528f6978768a836bc2cfc4b1a1ac3e7f161f83cbf3a72be5b752dad3"
+    }
+  ]
+}

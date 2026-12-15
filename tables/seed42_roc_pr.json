@@ -22,8 +22,8 @@
     {
       "seed": 42,
       "class_name": "pitted_surface",
-      "roc_auc": 1.0,
-      "average_precision": 1.0
+      "roc_auc": 0.9998888888888888,
+      "average_precision": 0.9994623655913978
     },
     {
       "seed": 42,
@@ -34,8 +34,8 @@
     {
       "seed": 42,
       "class_name": "scratches",
-      "roc_auc": 1.0,
-      "average_precision": 1.0
+      "roc_auc": 0.9998888888888889,
+      "average_precision": 0.9994489981785064
     }
   ]
 }

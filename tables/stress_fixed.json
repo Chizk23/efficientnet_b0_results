@@ -4,110 +4,110 @@
     {
       "seed": 42,
       "split": "test_neu_clean",
-      "macro_f1": 99.44666391146623,
+      "macro_f1": 98.88873452502239,
       "delta_clean_f1_pp": 0.0
     },
     {
       "seed": 42,
       "split": "test_enriched",
-      "macro_f1": 88.4704715815019,
-      "delta_clean_f1_pp": -10.976192329964334
+      "macro_f1": 91.85959986498511,
+      "delta_clean_f1_pp": -7.029134660037272
     },
     {
       "seed": 42,
       "split": "test_blur_7px",
-      "macro_f1": 58.2445120097517,
-      "delta_clean_f1_pp": -41.20215190171453
+      "macro_f1": 98.32557939744846,
+      "delta_clean_f1_pp": -0.5631551275739213
     },
     {
       "seed": 42,
       "split": "test_blur_11px",
-      "macro_f1": 29.473647508470556,
-      "delta_clean_f1_pp": -69.97301640299568
+      "macro_f1": 90.22756993595476,
+      "delta_clean_f1_pp": -8.661164589067624
     },
     {
       "seed": 42,
       "split": "test_glare",
-      "macro_f1": 97.78304118982085,
-      "delta_clean_f1_pp": -1.6636227216453818
+      "macro_f1": 97.48319717612878,
+      "delta_clean_f1_pp": -1.4055373488936027
     },
     {
       "seed": 42,
       "split": "test_blur",
-      "macro_f1": 45.53686883465391,
-      "delta_clean_f1_pp": -53.90979507681232
+      "macro_f1": 94.30377918870546,
+      "delta_clean_f1_pp": -4.5849553363169235
     },
     {
       "seed": 123,
       "split": "test_neu_clean",
-      "macro_f1": 99.16168448210178,
+      "macro_f1": 99.16429381670024,
       "delta_clean_f1_pp": 0.0
     },
     {
       "seed": 123,
       "split": "test_enriched",
-      "macro_f1": 89.96280687898425,
-      "delta_clean_f1_pp": -9.198877603117523
+      "macro_f1": 89.34993143516343,
+      "delta_clean_f1_pp": -9.81436238153681
     },
     {
       "seed": 123,
       "split": "test_blur_7px",
-      "macro_f1": 68.45571450747836,
-      "delta_clean_f1_pp": -30.705969974623414
+      "macro_f1": 97.17854507289746,
+      "delta_clean_f1_pp": -1.9857487438027732
     },
     {
       "seed": 123,
       "split": "test_blur_11px",
-      "macro_f1": 49.76307178852667,
-      "delta_clean_f1_pp": -49.3986126935751
+      "macro_f1": 90.73831054829412,
+      "delta_clean_f1_pp": -8.425983268406114
     },
     {
       "seed": 123,
       "split": "test_glare",
-      "macro_f1": 95.79603250514297,
-      "delta_clean_f1_pp": -3.3656519769588016
+      "macro_f1": 90.49651237863692,
+      "delta_clean_f1_pp": -8.667781438063315
     },
     {
       "seed": 123,
       "split": "test_blur",
-      "macro_f1": 59.531336538736824,
-      "delta_clean_f1_pp": -39.63034794336495
+      "macro_f1": 94.03575438167626,
+      "delta_clean_f1_pp": -5.128539435023981
     },
     {
       "seed": 2026,
       "split": "test_neu_clean",
-      "macro_f1": 98.61558574963814,
+      "macro_f1": 98.31343304096495,
       "delta_clean_f1_pp": 0.0
     },
     {
       "seed": 2026,
       "split": "test_enriched",
-      "macro_f1": 91.35964609110388,
-      "delta_clean_f1_pp": -7.25593965853426
+      "macro_f1": 91.22574788067746,
+      "delta_clean_f1_pp": -7.087685160287492
     },
     {
       "seed": 2026,
       "split": "test_blur_7px",
-      "macro_f1": 65.12796985372712,
-      "delta_clean_f1_pp": -33.48761589591102
+      "macro_f1": 96.92845773494487,
+      "delta_clean_f1_pp": -1.3849753060200811
     },
     {
       "seed": 2026,
       "split": "test_blur_11px",
-      "macro_f1": 48.97689913754357,
-      "delta_clean_f1_pp": -49.638686612094574
+      "macro_f1": 92.73095937804283,
+      "delta_clean_f1_pp": -5.582473662922126
     },
     {
       "seed": 2026,
       "split": "test_glare",
-      "macro_f1": 97.7839880256823,
-      "delta_clean_f1_pp": -0.8315977239558379
+      "macro_f1": 97.4934671205231,
+      "delta_clean_f1_pp": -0.8199659204418452
     },
     {
       "seed": 2026,
       "split": "test_blur",
-      "macro_f1": 57.24062546536809,
-      "delta_clean_f1_pp": -41.37496028427005
+      "macro_f1": 94.84495734575479,
+      "delta_clean_f1_pp": -3.4684756952101594
     }
   ]
 }
