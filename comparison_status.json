@@ -1,0 +1,10 @@
+{
+  "mismatches": [],
+  "evaluated_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "full_comparison": true,
+  "baseline": "Archived EfficientNet-B0 Kaggle results"
+}

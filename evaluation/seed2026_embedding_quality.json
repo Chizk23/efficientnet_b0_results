@@ -1,5 +1,5 @@
 {
-  "silhouette_1280d": 0.8795285820960999,
-  "davies_bouldin_1280d": 0.15780848529612537,
+  "silhouette_256d": 0.7441990971565247,
+  "davies_bouldin_256d": 0.4126124375751821,
   "note": "Quality metrics computed in original feature space; t-SNE is qualitative."
 }

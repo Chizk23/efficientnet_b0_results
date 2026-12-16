@@ -16,13 +16,33 @@
   "cuda": "13.0",
   "cudnn": 92700,
   "cpu_threads": 2,
-  "model": "torchvision EfficientNet-B0, standard architecture, six-class head",
+  "model": "torchvision MSF-EfficientNet-B0, MSF features [3,5,8], six-class head",
   "pretrained": false,
   "metric_units": "evaluation percent; training history fractions",
   "config": {
+    "blur_aug": {
+      "enabled": false,
+      "prob": 0.0
+    },
+    "model_key": "msf_efficientnet_b0",
+    "msf": {
+      "indices": [
+        3,
+        5,
+        8
+      ],
+      "channels": [
+        40,
+        112,
+        1280
+      ],
+      "projection": 96,
+      "align": 7,
+      "fused_channels": 256
+    },
     "data_root": "",
-    "output_dir": "/kaggle/working/efficientnet_b0_results",
-    "support_dir": "/kaggle/working/steel_support",
+    "output_dir": "/kaggle/working/msf_efficientnet_b0_results",
+    "support_dir": "/kaggle/working/msf_support",
     "auto_download": false,
     "seeds": [
       42,
@@ -30,6 +50,7 @@
       2026
     ],
     "epochs": 80,
+    "early_stopping_patience": 0,
     "batch_size": 32,
     "num_workers": 0,
     "learning_rate": 0.001,
@@ -52,8 +73,8 @@
     "progressive_stress": true,
     "explainability": true,
     "figures_dpi": 300,
-    "latency_gpu_warmup": 100,
-    "latency_gpu_runs": 300,
+    "latency_gpu_warmup": 50,
+    "latency_gpu_runs": 200,
     "latency_cpu_warmup": 10,
     "latency_cpu_runs": 50,
     "reference_checkpoints_dir": "",

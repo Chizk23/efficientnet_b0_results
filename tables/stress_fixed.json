@@ -4,110 +4,110 @@
     {
       "seed": 42,
       "split": "test_neu_clean",
-      "macro_f1": 99.44666391146623,
+      "macro_f1": 98.59998686340647,
       "delta_clean_f1_pp": 0.0
     },
     {
       "seed": 42,
       "split": "test_enriched",
-      "macro_f1": 88.4704715815019,
-      "delta_clean_f1_pp": -10.976192329964334
+      "macro_f1": 86.53245322746224,
+      "delta_clean_f1_pp": -12.06753363594423
     },
     {
       "seed": 42,
       "split": "test_blur_7px",
-      "macro_f1": 58.2445120097517,
-      "delta_clean_f1_pp": -41.20215190171453
+      "macro_f1": 71.68908232149533,
+      "delta_clean_f1_pp": -26.910904541911137
     },
     {
       "seed": 42,
       "split": "test_blur_11px",
-      "macro_f1": 29.473647508470556,
-      "delta_clean_f1_pp": -69.97301640299568
+      "macro_f1": 59.83024611452786,
+      "delta_clean_f1_pp": -38.76974074887861
     },
     {
       "seed": 42,
       "split": "test_glare",
-      "macro_f1": 97.78304118982085,
-      "delta_clean_f1_pp": -1.6636227216453818
+      "macro_f1": 98.05135915465215,
+      "delta_clean_f1_pp": -0.5486277087543243
     },
     {
       "seed": 42,
       "split": "test_blur",
-      "macro_f1": 45.53686883465391,
-      "delta_clean_f1_pp": -53.90979507681232
+      "macro_f1": 65.87317679400319,
+      "delta_clean_f1_pp": -32.726810069403285
     },
     {
       "seed": 123,
       "split": "test_neu_clean",
-      "macro_f1": 99.16168448210178,
+      "macro_f1": 98.33508856692632,
       "delta_clean_f1_pp": 0.0
     },
     {
       "seed": 123,
       "split": "test_enriched",
-      "macro_f1": 89.96280687898425,
-      "delta_clean_f1_pp": -9.198877603117523
+      "macro_f1": 87.98877439722511,
+      "delta_clean_f1_pp": -10.346314169701202
     },
     {
       "seed": 123,
       "split": "test_blur_7px",
-      "macro_f1": 68.45571450747836,
-      "delta_clean_f1_pp": -30.705969974623414
+      "macro_f1": 70.77843370281114,
+      "delta_clean_f1_pp": -27.556654864115174
     },
     {
       "seed": 123,
       "split": "test_blur_11px",
-      "macro_f1": 49.76307178852667,
-      "delta_clean_f1_pp": -49.3986126935751
+      "macro_f1": 58.28101530277742,
+      "delta_clean_f1_pp": -40.0540732641489
     },
     {
       "seed": 123,
       "split": "test_glare",
-      "macro_f1": 95.79603250514297,
-      "delta_clean_f1_pp": -3.3656519769588016
+      "macro_f1": 88.71558299883027,
+      "delta_clean_f1_pp": -9.619505568096045
     },
     {
       "seed": 123,
       "split": "test_blur",
-      "macro_f1": 59.531336538736824,
-      "delta_clean_f1_pp": -39.63034794336495
+      "macro_f1": 64.67009124396643,
+      "delta_clean_f1_pp": -33.66499732295989
     },
     {
       "seed": 2026,
       "split": "test_neu_clean",
-      "macro_f1": 98.61558574963814,
+      "macro_f1": 98.89495914163847,
       "delta_clean_f1_pp": 0.0
     },
     {
       "seed": 2026,
       "split": "test_enriched",
-      "macro_f1": 91.35964609110388,
-      "delta_clean_f1_pp": -7.25593965853426
+      "macro_f1": 87.90342052313883,
+      "delta_clean_f1_pp": -10.991538618499632
     },
     {
       "seed": 2026,
       "split": "test_blur_7px",
-      "macro_f1": 65.12796985372712,
-      "delta_clean_f1_pp": -33.48761589591102
+      "macro_f1": 68.03969694744242,
+      "delta_clean_f1_pp": -30.855262194196044
     },
     {
       "seed": 2026,
       "split": "test_blur_11px",
-      "macro_f1": 48.97689913754357,
-      "delta_clean_f1_pp": -49.638686612094574
+      "macro_f1": 54.63721768066866,
+      "delta_clean_f1_pp": -44.257741460969804
     },
     {
       "seed": 2026,
       "split": "test_glare",
-      "macro_f1": 97.7839880256823,
-      "delta_clean_f1_pp": -0.8315977239558379
+      "macro_f1": 97.49901574934273,
+      "delta_clean_f1_pp": -1.3959433922957345
     },
     {
       "seed": 2026,
       "split": "test_blur",
-      "macro_f1": 57.24062546536809,
-      "delta_clean_f1_pp": -41.37496028427005
+      "macro_f1": 61.469859319578255,
+      "delta_clean_f1_pp": -37.42509982206021
     }
   ]
 }

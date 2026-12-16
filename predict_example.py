@@ -1,12 +1,12 @@
-"""Load your own EfficientNet-B0 best checkpoint; run from the exported bundle."""
+"""Load your own MSF-EfficientNet-B0 best checkpoint; run from the exported bundle."""
 from pathlib import Path
 import cv2
 import torch
-from efficientnet_steel import EfficientNetSteel, fusion, CLASS_NAMES
+from msf_steel import MSFEfficientNetSteel, fusion, CLASS_NAMES
 
 def predict(image_path, checkpoint_path, device="cpu"):
     checkpoint=torch.load(checkpoint_path,map_location="cpu",weights_only=True)
-    model=EfficientNetSteel(**checkpoint["model_kwargs"]).to(device)
+    model=MSFEfficientNetSteel(**checkpoint["model_kwargs"]).to(device)
     model.load_state_dict(checkpoint["model_state_dict"],strict=True);model.eval()
     gray=cv2.imread(str(image_path),cv2.IMREAD_GRAYSCALE)
     if gray is None: raise ValueError("Cannot read image")

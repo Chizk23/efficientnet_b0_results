@@ -1,0 +1,53 @@
+{
+  "note": "",
+  "rows": [
+    {
+      "model": "MSF-EfficientNet-B0",
+      "seed": 42,
+      "params": 4221378,
+      "params_m": 4.221378,
+      "macs_g": 0.429125312,
+      "profile_error": null,
+      "gpu_latency_ms": 8.195444670000143,
+      "gpu_fps": 122.01900449167239,
+      "cpu_latency_ms": 29.040052720001768,
+      "cpu_fps": 34.43519919339661,
+      "timing_protocol": "FP32 batch=1 forward only; excludes image IO/preprocessing/host-to-device transfer",
+      "gpu_name": "Tesla T4",
+      "cpu_threads": 2,
+      "profiler": "thop; GMACs, not doubled FLOPs"
+    },
+    {
+      "model": "MSF-EfficientNet-B0",
+      "seed": 123,
+      "params": 4221378,
+      "params_m": 4.221378,
+      "macs_g": 0.429125312,
+      "profile_error": null,
+      "gpu_latency_ms": 8.870185134996973,
+      "gpu_fps": 112.73721853386562,
+      "cpu_latency_ms": 32.59939334000592,
+      "cpu_fps": 30.67541747081538,
+      "timing_protocol": "FP32 batch=1 forward only; excludes image IO/preprocessing/host-to-device transfer",
+      "gpu_name": "Tesla T4",
+      "cpu_threads": 2,
+      "profiler": "thop; GMACs, not doubled FLOPs"
+    },
+    {
+      "model": "MSF-EfficientNet-B0",
+      "seed": 2026,
+      "params": 4221378,
+      "params_m": 4.221378,
+      "macs_g": 0.429125312,
+      "profile_error": null,
+      "gpu_latency_ms": 8.277741325000534,
+      "gpu_fps": 120.80590111940174,
+      "cpu_latency_ms": 29.163257079999312,
+      "cpu_fps": 34.28972275822436,
+      "timing_protocol": "FP32 batch=1 forward only; excludes image IO/preprocessing/host-to-device transfer",
+      "gpu_name": "Tesla T4",
+      "cpu_threads": 2,
+      "profiler": "thop; GMACs, not doubled FLOPs"
+    }
+  ]
+}
