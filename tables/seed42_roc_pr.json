@@ -10,8 +10,8 @@
     {
       "seed": 42,
       "class_name": "inclusion",
-      "roc_auc": 1.0,
-      "average_precision": 1.0
+      "roc_auc": 0.9989444444444444,
+      "average_precision": 0.9951523158798468
     },
     {
       "seed": 42,
@@ -22,8 +22,8 @@
     {
       "seed": 42,
       "class_name": "pitted_surface",
-      "roc_auc": 1.0,
-      "average_precision": 1.0
+      "roc_auc": 0.9992777777777778,
+      "average_precision": 0.9964413377050243
     },
     {
       "seed": 42,

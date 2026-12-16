@@ -1,0 +1,8 @@
+{
+  "seed": 42,
+  "best_epoch": 15,
+  "best_val_macro_f1": 0.9737789240342923,
+  "completed_epochs": 80,
+  "invocation_seconds": 1938.037192981,
+  "interrupted": false
+}
