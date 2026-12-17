@@ -1,0 +1,35 @@
+{
+  "note": "Independent branch accuracy on clean test.",
+  "rows": [
+    {
+      "seed": 42,
+      "best_epoch": 65,
+      "clean_acc_fused_pct": 100.0,
+      "clean_acc_main1280_only_pct": 100.0,
+      "clean_acc_msf256_only_pct": 99.72,
+      "logit_std_main": 1.788,
+      "logit_std_msf": 1.795,
+      "alpha_gate_mean": 0.2
+    },
+    {
+      "seed": 123,
+      "best_epoch": 27,
+      "clean_acc_fused_pct": 99.72,
+      "clean_acc_main1280_only_pct": 99.72,
+      "clean_acc_msf256_only_pct": 99.72,
+      "logit_std_main": 1.728,
+      "logit_std_msf": 1.781,
+      "alpha_gate_mean": 0.212
+    },
+    {
+      "seed": 2026,
+      "best_epoch": 63,
+      "clean_acc_fused_pct": 99.72,
+      "clean_acc_main1280_only_pct": 99.72,
+      "clean_acc_msf256_only_pct": 99.72,
+      "logit_std_main": 1.785,
+      "logit_std_msf": 1.808,
+      "alpha_gate_mean": 0.187
+    }
+  ]
+}

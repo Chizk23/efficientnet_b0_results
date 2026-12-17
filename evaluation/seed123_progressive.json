@@ -5,78 +5,78 @@
       "seed": 123,
       "kind": "blur",
       "severity": 0,
-      "macro_f1": 99.16168448210178,
-      "accuracy": 99.16666666666667
+      "macro_f1": 99.72220293075908,
+      "accuracy": 99.72222222222223
     },
     {
       "seed": 123,
       "kind": "blur",
       "severity": 3,
-      "macro_f1": 98.3370995444531,
-      "accuracy": 98.33333333333333
+      "macro_f1": 99.72220293075908,
+      "accuracy": 99.72222222222223
     },
     {
       "seed": 123,
       "kind": "blur",
       "severity": 5,
-      "macro_f1": 76.17898684897688,
-      "accuracy": 81.94444444444444
+      "macro_f1": 83.28953233754966,
+      "accuracy": 85.0
     },
     {
       "seed": 123,
       "kind": "blur",
       "severity": 7,
-      "macro_f1": 68.45571450747836,
-      "accuracy": 73.61111111111111
+      "macro_f1": 67.70532667639881,
+      "accuracy": 73.05555555555556
     },
     {
       "seed": 123,
       "kind": "blur",
       "severity": 9,
-      "macro_f1": 58.92749421394042,
-      "accuracy": 64.16666666666667
+      "macro_f1": 59.1177249518149,
+      "accuracy": 65.0
     },
     {
       "seed": 123,
       "kind": "blur",
       "severity": 11,
-      "macro_f1": 49.76307178852667,
-      "accuracy": 55.00000000000001
+      "macro_f1": 50.365448811025836,
+      "accuracy": 55.55555555555556
     },
     {
       "seed": 123,
       "kind": "blur",
       "severity": 15,
-      "macro_f1": 27.41473467246916,
-      "accuracy": 32.5
+      "macro_f1": 34.83707318781832,
+      "accuracy": 39.72222222222222
     },
     {
       "seed": 123,
       "kind": "glare",
       "severity": 0,
-      "macro_f1": 99.16168448210178,
-      "accuracy": 99.16666666666667
+      "macro_f1": 99.72220293075908,
+      "accuracy": 99.72222222222223
     },
     {
       "seed": 123,
       "kind": "glare",
       "severity": 0.2,
-      "macro_f1": 99.16168448210178,
-      "accuracy": 99.16666666666667
+      "macro_f1": 99.44440586151816,
+      "accuracy": 99.44444444444444
     },
     {
       "seed": 123,
       "kind": "glare",
       "severity": 0.35,
-      "macro_f1": 95.79603250514297,
-      "accuracy": 95.83333333333334
+      "macro_f1": 94.97111668022717,
+      "accuracy": 95.0
     },
     {
       "seed": 123,
       "kind": "glare",
       "severity": 0.5,
-      "macro_f1": 80.03228773112124,
-      "accuracy": 81.38888888888889
+      "macro_f1": 84.21294281121978,
+      "accuracy": 85.0
     }
   ]
 }
