@@ -1,119 +1,58 @@
-# MSF-EfficientNet-B0 — Phân loại Khuyết tật Bề mặt Thép
+# MSF-EfficientNet-B0 V5 — thí nghiệm phân loại khuyết tật thép
 
-Kho lưu trữ kết quả thực nghiệm chuẩn hóa (3 seeds độc lập, không dùng online blur augmentation) cho mô hình **MSF-EfficientNet-B0** (`MSFEfficientNetSteel`) trên bài toán phân loại khuyết tật bề mặt thép.
+Nhánh này bổ sung kết quả **V5** vào repository EfficientNet-B0. Toàn bộ đầu ra V5 nằm trong [`msf_efficientnet_b0_v5_results/`](msf_efficientnet_b0_v5_results/), gồm checkpoint, lịch sử train, dự đoán, audit dữ liệu, bảng metric và báo cáo HTML.
 
----
+## Tóm tắt V5
 
-## 1. Giới thiệu bài toán & Dữ liệu
+V5 là biến thể MSF của EfficientNet-B0. Các đặc trưng từ stages 3/5/8 được chiếu và căn chỉnh để fusion tại `14×14`; nhánh có Coordinate Attention, khối depthwise multi-scale và hạ mẫu về `7×7` trước pooling/classifier. Mô hình được khởi tạo từ đầu (`weights=None`).
 
-### Bài toán
-Phân loại **6 lớp khuyết tật bề mặt thép**: `crazing`, `inclusion`, `patches`, `pitted_surface`, `rolled-in_scale`, `scratches` từ ảnh ROI kích thước `224 × 224`, đồng thời kiểm tra khả năng chống chịu của mô hình trước các điều kiện nhiễu thực tế trong nhà máy:
-- **Clean (`test_neu_clean`)**: Ảnh chuẩn từ nguồn `NEU-DET` (360 ảnh).
-- **Enriched (`test_enriched`)**: Ảnh đa nguồn từ `Severstal` và `XSDD` (210 ảnh).
-- **Glare (`test_glare`)**: Biến đổi lóa sáng (`amplitude = 0.35`, 360 ảnh).
-- **Blur (`test_blur_7px`, `test_blur_11px`, `test_blur`)**: Biến đổi nhòe chuyển động ngang ở mức `7px` và `11px` (360 ảnh/mức, gộp 720 ảnh).
+Kết quả dưới đây là macro-F1 phần trăm, mean ± sample standard deviation (`ddof=1`) trên ba seed `[42, 123, 2026]`:
 
-### Bộ dữ liệu (`roi224-v1.0.0`) & Tiền xử lý (`fusion_3ch`)
-- **Phân chia cố định** (không chia lại, kiểm tra không trùng lặp `origin_id`/pixel qua `data_audit/`):
-  - `train_raw`: `1.938` ảnh gốc (`323` ảnh/lớp) → `train_aug`: `6.600` ảnh tăng cường offline bằng `BORDER_REFLECT_101` theo `train_aug.csv` (`1.100` ảnh/lớp).
-  - `val`: `342` ảnh (`57` ảnh/lớp).
-  - `test_neu_clean`: `360` ảnh (`60` ảnh/lớp) | `test_enriched`: `210` ảnh (`35` ảnh/lớp).
-- **Biểu diễn đầu vào `fusion_3ch`**: Ghép 3 kênh `Gray + CLAHE + Bilateral/Sobel` (`224 × 224 × 3`), chuẩn hóa theo `mean/std` tính duy nhất trên `train_aug`.
+| Split | Macro-F1 |
+| --- | ---: |
+| Clean | **99.81 ± 0.16** |
+| Glare | **98.89 ± 0.55** |
+| Enriched | 89.76 ± 1.08 |
+| Blur gộp (7px + 11px) | **63.50 ± 3.52** |
+| Blur 7px | 73.21 ± 4.97 |
+| Blur 11px | 52.79 ± 3.13 |
 
----
+Trong cùng gói kết quả, EfficientNet-B0 baseline có macro-F1 lần lượt `99.07 ± 0.42` Clean, `97.12 ± 1.15` Glare, `89.93 ± 1.44` Enriched và `54.10 ± 7.51` Blur gộp. V5 tăng Clean, Glare và Blur gộp; Enriched thấp hơn baseline khoảng `0.17` điểm phần trăm.
 
-## 2. Kiến trúc mô hình (`MSFEfficientNetSteel`)
+### Lưu ý về crazing dưới blur
 
-Mô hình sử dụng backbone **EfficientNet-B0** học từ đầu (`weights=None`), trích xuất đặc trưng đa tỷ lệ tại 3 tầng `(3, 5, 8)` để giữ lại cả chi tiết biên nhỏ (vết nứt, trầy xước) lẫn ngữ cảnh toàn cục:
+Macro-F1 của lớp `crazing` trên Blur gộp là **8.70 ± 15.06%**; trên Blur 7px là `14.72 ± 25.49%`, và trên Blur 11px là `1.09 ± 1.89%`. Mức trung bình Blur gộp tăng không có nghĩa mọi lớp đều được cải thiện; `crazing` vẫn rất yếu và dao động mạnh giữa các seed.
 
-```mermaid
-flowchart LR
-    X["Input 3ch (224x224x3)\nGray + CLAHE + Sobel"] --> B["EfficientNet-B0 Backbone\n(weights=None)"]
-    B --> F3["Stage 3 (40 ch, 28x28)"]
-    B --> F5["Stage 5 (112 ch, 14x14)"]
-    B --> F8["Stage 8 (1280 ch, 7x7)"]
-    F3 --> P3["1x1 Conv-BN-SiLU -> 96 ch\nAdaptiveAvgPool (7x7)"]
-    F5 --> P5["1x1 Conv-BN-SiLU -> 96 ch\nAdaptiveAvgPool (7x7)"]
-    F8 --> P8["1x1 Conv-BN-SiLU -> 96 ch\nAdaptiveAvgPool (7x7)"]
-    P3 --> CAT["Concat (288 ch, 7x7)"]
-    P5 --> CAT
-    P8 --> CAT
-    CAT --> HEAD["conv_head: 1x1 Conv-BN-SiLU\n288 -> 256 ch"]
-    HEAD --> POOL["Global AvgPool + Dropout(0.2)\nLinear(256 -> 6)"]
-```
+## Protocol và tính tái lập
 
----
+- Dataset: `roi224-v1.0.0`, giữ manifest/split chính thức; input `fusion_3ch`.
+- `blur_aug` tắt (`enabled=false`, `prob=0`); không online augmentation.
+- Một `CrossEntropyLoss(label_smoothing=0.05)`; không EMA và không auxiliary loss.
+- 80 epochs, batch size 32, AdamW (`lr=1e-3`, `weight_decay=5e-4`), warmup 5 epochs + cosine (`eta_min=1e-5`), gradient clip 2.0.
+- Ba seed: `42`, `123`, `2026`; cả ba có đủ 80 epoch và được đánh giá sau khi train hoàn tất.
+- Trạng thái lưu trong `run_status.json`; `comparison_status.json` ghi nhận đủ seed và không mismatch cấu hình so với baseline.
 
-## 3. Cấu hình huấn luyện chuẩn
+**Đây là thí nghiệm phát triển tiếp nối.** Kết quả trên các split test đã được xem trong quá trình phát triển những phiên bản trước, vì vậy không diễn giải chúng như đánh giá mù/độc lập.
 
-- **Chế độ chạy**: `task = "train"`, `resume_dir = ""` (train độc lập cả 3 seeds)
-- **Tắt blur online**: `blur_aug.enabled = false`, `prob = 0.0`
-- **Lịch học**: `80` epochs (`early_stopping_patience = 0`), `batch_size = 32`
-- **Optimizer & Scheduler**: `AdamW(lr=1e-3, weight_decay=5e-4)`, 5 epochs linear warmup + Cosine Annealing (`eta_min=1e-5`)
-- **Regularization**: `CrossEntropyLoss(label_smoothing=0.05)`, `grad_clip_norm = 2.0`, `dropout = 0.2`, `stochastic_depth_prob = 0.2`
-- **Seeds**: `[42, 123, 2026]` (báo cáo `Mean ± Std` với `ddof=1`)
+## Tài nguyên tính toán
 
----
+| Chỉ số | V5 |
+| --- | ---: |
+| Parameters | 4.263M |
+| MACs | 0.444G |
+| Tesla T4 latency | khoảng 9.61–9.97 ms (FP32, batch 1, forward only) |
 
-## 4. Kết quả thực nghiệm (3 Seeds)
+Latency được đo trên T4 với 50 warmup và 200 lần đo mỗi seed. So sánh tốc độ chỉ có ý nghĩa khi thiết bị và quy trình đo tương đồng.
 
-### Độ chính xác trên 7 tập đánh giá (`tables/metrics_mean_std.csv`)
+## Các tệp nên xem
 
-| Tập đánh giá | Số mẫu | Accuracy (%) | Macro-F1 (%) | Precision (%) | Recall (%) |
-| --- | ---: | --- | --- | --- | --- |
-| `val` | 342 | 97.56 ± 0.17 | 97.57 ± 0.16 | 97.60 ± 0.15 | 97.56 ± 0.17 |
-| `test_neu_clean` | 360 | 98.61 ± 0.28 | 98.61 ± 0.28 | 98.68 ± 0.29 | 98.61 ± 0.28 |
-| `test_enriched` | 210 | 87.62 ± 0.82 | 87.47 ± 0.82 | 87.64 ± 0.79 | 87.62 ± 0.82 |
-| `test_glare` | 360 | 94.81 ± 5.14 | 94.76 ± 5.24 | 95.64 ± 3.91 | 94.81 ± 5.14 |
-| `test_blur_7px` | 360 | 75.46 ± 2.10 | 70.17 ± 1.90 | 73.99 ± 9.16 | 75.46 ± 2.10 |
-| `test_blur_11px` | 360 | 63.06 ± 2.47 | 57.58 ± 2.67 | 60.11 ± 2.58 | 63.06 ± 2.47 |
-| `test_blur` (gộp) | 720 | 69.26 ± 2.28 | 64.00 ± 2.28 | 69.69 ± 9.67 | 69.26 ± 2.28 |
+- [`Bao_cao_MSF.html`](msf_efficientnet_b0_v5_results/Bao_cao_MSF.html): báo cáo trực quan.
+- [`tables/metrics_mean_std.csv`](msf_efficientnet_b0_v5_results/tables/metrics_mean_std.csv): mean/std cho các split.
+- [`tables/per_seed_metrics.csv`](msf_efficientnet_b0_v5_results/tables/per_seed_metrics.csv): kết quả từng seed.
+- [`tables/per_class_mean_std.csv`](msf_efficientnet_b0_v5_results/tables/per_class_mean_std.csv): kết quả theo lớp, gồm crazing.
+- [`tables/vs_b0.csv`](msf_efficientnet_b0_v5_results/tables/vs_b0.csv): đối chiếu V5 với EfficientNet-B0.
+- [`tables/hardware_per_seed.csv`](msf_efficientnet_b0_v5_results/tables/hardware_per_seed.csv): Params, MACs, latency từng seed.
+- `checkpoints/*_best.pth`: checkpoint tốt nhất theo validation.
+- `histories/`: log đủ 80 epoch cho từng seed.
 
-> So với `EfficientNet-B0` gốc (58.98% Accuracy / 54.10% Macro-F1 trên `test_blur`), việc hợp nhất đa tầng giúp **tăng +10.28% Accuracy (+9.90% Macro-F1)** trên tập `test_blur` (riêng `test_blur_11px` tăng **+14.35%**).
-
-### Thông số phần cứng (Kaggle Tesla T4, FP32, `batch_size=1`)
-
-Đo bằng `thop` với `50` lần warmup + `200` lần đo mỗi seed (`tables/hardware_per_seed.csv`):
-
-| Seed | Params (M) | MACs (G) | GPU Latency (ms) | GPU FPS | CPU Latency (ms) |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| 42 | 4.221 | 0.429 | 8.20 | 122.02 | 29.04 |
-| 123 | 4.221 | 0.429 | 8.87 | 112.74 | 32.60 |
-| 2026 | 4.221 | 0.429 | 8.28 | 120.81 | 29.16 |
-| **Mean ± Std** | **4.221** | **0.429** | **8.45 ± 0.37** | **118.52 ± 5.05** | **30.27 ± 2.02** |
-
----
-
-## 5. Cấu trúc thư mục dự án
-
-```text
-efficientnet_b0_results/
-├── README.md                        # Tài liệu tổng quan dự án & kết quả
-├── Bao_cao_MSF.html                 # Báo cáo HTML tổng hợp trực quan
-├── REPORT_MSF_EFFICIENTNET_B0.md    # Báo cáo Markdown tự động sinh từ thực nghiệm
-├── msf_steel.py                     # Mã nguồn train, đánh giá & xuất biểu đồ/bảng
-├── predict_example.py               # Ví dụ suy luận từ checkpoint *_best.pth
-├── project_reference_models.py      # Định nghĩa các mô hình tham chiếu để đối chiếu
-├── config.json                      # Toàn bộ siêu tham số & cấu hình thực nghiệm
-├── run_status.json                  # Trạng thái hoàn thành (COMPLETE, task: train)
-├── environment.json                 # Thông tin Python, PyTorch, CUDA, GPU Tesla T4
-├── normalization.json               # Mean/Std 3 kênh tính từ train_aug
-├── DATA_PROVENANCE.json             # Nguồn gốc & mã SHA256 của roi224-v1.0.0.zip
-├── ARTIFACTS_SHA256.json            # Kiểm tra toàn vẹn SHA256 của mọi file xuất ra
-├── checkpoints/                     # Trọng số mô hình cho 3 seeds (42, 123, 2026)
-│   ├── msf_efficientnet_b0_seed{42,123,2026}_best.pth
-│   └── msf_efficientnet_b0_seed{42,123,2026}_last.pth
-├── histories/                       # Log huấn luyện 80 epochs/seed (.csv, .json, .md)
-├── tables/                          # Bảng tổng hợp (.csv, .json, .md)
-│   ├── per_seed_metrics.csv         # Độ chính xác từng seed trên 7 tập
-│   ├── metrics_mean_std.csv         # Mean ± Std tổng hợp
-│   ├── per_class_mean_std.csv       # Chi tiết theo từng lớp khuyết tật
-│   ├── hardware_per_seed.csv        # Params, MACs, T4 latency & FPS
-│   └── vs_b0.csv / comparison_with_project.csv
-├── figures/                         # Biểu đồ (PNG & PDF) training, CM, ROC/PR, Grad-CAM
-├── evaluation/                      # Kết quả chi tiết, embedding t-SNE, ROC/PR từng seed
-├── predictions/                     # Dự đoán từng ảnh & xác suất 6 lớp
-├── data_audit/                      # Kiểm toán dữ liệu (PASS, zero overlap) & manifests
-├── baseline_b0/                     # Kết quả EfficientNet-B0 gốc để đối chiếu trực tiếp
-└── vendor/                          # Thư viện thop đóng gói kèm (MIT License)
-```
+Các con số đầy đủ và metadata nằm trong thư mục V5; README tóm tắt không thay thế bảng CSV/JSON nguồn.
