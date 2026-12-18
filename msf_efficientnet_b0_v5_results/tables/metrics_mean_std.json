@@ -1,0 +1,103 @@
+{
+  "note": "Sample std ddof=1; N/A for one seed, not an invented zero uncertainty.",
+  "rows": [
+    {
+      "model": "MSF-EfficientNet-B0",
+      "split": "val",
+      "num_seeds": 3,
+      "seeds": "42,123,2026",
+      "accuracy_mean": 97.46588693957115,
+      "accuracy_std": 0.1688158681841059,
+      "macro_f1_mean": 97.47359503411745,
+      "macro_f1_std": 0.16850760491190458,
+      "macro_precision_mean": 97.52334362086441,
+      "macro_precision_std": 0.17099041486063338,
+      "macro_recall_mean": 97.46588693957115,
+      "macro_recall_std": 0.1688158681840977
+    },
+    {
+      "model": "MSF-EfficientNet-B0",
+      "split": "test_neu_clean",
+      "num_seeds": 3,
+      "seeds": "42,123,2026",
+      "accuracy_mean": 99.81481481481482,
+      "accuracy_std": 0.16037507477489238,
+      "macro_f1_mean": 99.81480195383938,
+      "macro_f1_std": 0.16038621270633335,
+      "macro_precision_mean": 99.81785063752277,
+      "macro_precision_std": 0.1577459751884197,
+      "macro_recall_mean": 99.81481481481482,
+      "macro_recall_std": 0.16037507477489238
+    },
+    {
+      "model": "MSF-EfficientNet-B0",
+      "split": "test_enriched",
+      "num_seeds": 3,
+      "seeds": "42,123,2026",
+      "accuracy_mean": 89.84126984126983,
+      "accuracy_std": 0.9912695235553023,
+      "macro_f1_mean": 89.7618852084197,
+      "macro_f1_std": 1.0822384922129433,
+      "macro_precision_mean": 89.839740036975,
+      "macro_precision_std": 1.0569502219939069,
+      "macro_recall_mean": 89.84126984126983,
+      "macro_recall_std": 0.9912695235553046
+    },
+    {
+      "model": "MSF-EfficientNet-B0",
+      "split": "test_blur_7px",
+      "num_seeds": 3,
+      "seeds": "42,123,2026",
+      "accuracy_mean": 77.5,
+      "accuracy_std": 2.649831115047073,
+      "macro_f1_mean": 73.20813013201699,
+      "macro_f1_std": 4.973400975685931,
+      "macro_precision_mean": 74.74947359361117,
+      "macro_precision_std": 11.363158666720246,
+      "macro_recall_mean": 77.50000000000001,
+      "macro_recall_std": 2.649831115047081
+    },
+    {
+      "model": "MSF-EfficientNet-B0",
+      "split": "test_blur_11px",
+      "num_seeds": 3,
+      "seeds": "42,123,2026",
+      "accuracy_mean": 58.148148148148145,
+      "accuracy_std": 3.0471264207230186,
+      "macro_f1_mean": 52.789885466359316,
+      "macro_f1_std": 3.127146781022711,
+      "macro_precision_mean": 65.28739598599778,
+      "macro_precision_std": 12.805073570942795,
+      "macro_recall_mean": 58.148148148148145,
+      "macro_recall_std": 3.047126420723027
+    },
+    {
+      "model": "MSF-EfficientNet-B0",
+      "split": "test_glare",
+      "num_seeds": 3,
+      "seeds": "42,123,2026",
+      "accuracy_mean": 98.8888888888889,
+      "accuracy_std": 0.5555555555555571,
+      "macro_f1_mean": 98.8908608518499,
+      "macro_f1_std": 0.5525234977912159,
+      "macro_precision_mean": 98.91801075268818,
+      "macro_precision_std": 0.5209236538635027,
+      "macro_recall_mean": 98.8888888888889,
+      "macro_recall_std": 0.5555555555555571
+    },
+    {
+      "model": "MSF-EfficientNet-B0",
+      "split": "test_blur",
+      "num_seeds": 3,
+      "seeds": "42,123,2026",
+      "accuracy_mean": 67.82407407407408,
+      "accuracy_std": 2.333719103912693,
+      "macro_f1_mean": 63.50474622838678,
+      "macro_f1_std": 3.5212365725665866,
+      "macro_precision_mean": 69.68929789501597,
+      "macro_precision_std": 12.109368026272513,
+      "macro_recall_mean": 67.82407407407408,
+      "macro_recall_std": 2.333719103912693
+    }
+  ]
+}

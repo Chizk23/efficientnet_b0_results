@@ -1,0 +1,82 @@
+{
+  "note": "Same clean test origins; RNG seed 42 reset per glare severity.",
+  "rows": [
+    {
+      "seed": 2026,
+      "kind": "blur",
+      "severity": 0,
+      "macro_f1": 99.72220293075908,
+      "accuracy": 99.72222222222223
+    },
+    {
+      "seed": 2026,
+      "kind": "blur",
+      "severity": 3,
+      "macro_f1": 98.89095399204417,
+      "accuracy": 98.88888888888889
+    },
+    {
+      "seed": 2026,
+      "kind": "blur",
+      "severity": 5,
+      "macro_f1": 85.2928710696286,
+      "accuracy": 87.22222222222223
+    },
+    {
+      "seed": 2026,
+      "kind": "blur",
+      "severity": 7,
+      "macro_f1": 70.4286052112139,
+      "accuracy": 76.11111111111111
+    },
+    {
+      "seed": 2026,
+      "kind": "blur",
+      "severity": 9,
+      "macro_f1": 64.68002467859463,
+      "accuracy": 70.27777777777777
+    },
+    {
+      "seed": 2026,
+      "kind": "blur",
+      "severity": 11,
+      "macro_f1": 55.341272995951975,
+      "accuracy": 60.55555555555555
+    },
+    {
+      "seed": 2026,
+      "kind": "blur",
+      "severity": 15,
+      "macro_f1": 39.49442449442449,
+      "accuracy": 44.44444444444444
+    },
+    {
+      "seed": 2026,
+      "kind": "glare",
+      "severity": 0,
+      "macro_f1": 99.72220293075908,
+      "accuracy": 99.72222222222223
+    },
+    {
+      "seed": 2026,
+      "kind": "glare",
+      "severity": 0.2,
+      "macro_f1": 99.72220293075908,
+      "accuracy": 99.72222222222223
+    },
+    {
+      "seed": 2026,
+      "kind": "glare",
+      "severity": 0.35,
+      "macro_f1": 99.44444444444444,
+      "accuracy": 99.44444444444444
+    },
+    {
+      "seed": 2026,
+      "kind": "glare",
+      "severity": 0.5,
+      "macro_f1": 94.12923456178808,
+      "accuracy": 94.16666666666667
+    }
+  ]
+}

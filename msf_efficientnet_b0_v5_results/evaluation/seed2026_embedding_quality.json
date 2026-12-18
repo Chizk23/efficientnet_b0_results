@@ -1,0 +1,5 @@
+{
+  "silhouette_256d": 0.6741582155227661,
+  "davies_bouldin_256d": 0.5166243822650015,
+  "note": "Quality metrics computed in original feature space; t-SNE is qualitative."
+}

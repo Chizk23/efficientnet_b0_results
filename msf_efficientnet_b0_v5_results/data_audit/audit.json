@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "official_split": true,
+  "checks": {
+    "train_raw": {
+      "rows": 1938,
+      "unique_origins": 1938,
+      "sha256_bytes": "bdb56fc3df49fb5af075792f4b83a3954496c3332d4a7eab131094c0b9e9099f",
+      "sha256_canonical_records": "accb7c374a561c78c55532231f41e6e9126f3c96cc3abf18c6ca6bc345ebc926"
+    },
+    "train_aug": {
+      "rows": 6600,
+      "unique_origins": 1938,
+      "sha256_bytes": "12df10bf2fed6b3575565ae964a00bcc68e1d941b67227035a1fa26f1cd4bb3a",
+      "sha256_canonical_records": "5c18751a08930646d954569c8c6665fda620e681f210c79b7f2c2c86c1602707"
+    },
+    "train_neu_raw": {
+      "rows": 1224,
+      "unique_origins": 1224,
+      "sha256_bytes": "26e6715584e834b94f31b30d9bed102cfbf0b911a0609b2e628e9e1a7e9d1984",
+      "sha256_canonical_records": "b74fb3da9d595326b1d3c3b1c0b36f6ada98dd6e6b19bf2743921d949ab173b7"
+    },
+    "train_neu_aug": {
+      "rows": 4500,
+      "unique_origins": 1224,
+      "sha256_bytes": "b1cd3380c5ba3f5e64e7afb57814f434bc927523c51e08e6e0a50f1463f43165",
+      "sha256_canonical_records": "ff275be5005b89be05bfcc34f047ec40cc43f9a5b115c50a8cf891dba8dafb2d"
+    },
+    "val": {
+      "rows": 342,
+      "unique_origins": 342,
+      "sha256_bytes": "9a6598ff107e948bcf519205c58b1b8f772f8db14724220e18a76f3378959a93",
+      "sha256_canonical_records": "45789cfe0cf2efd2fe6eafb7ae1ef7ca20c550552503731ff2fd507656203709"
+    },
+    "test_neu_clean": {
+      "rows": 360,
+      "unique_origins": 360,
+      "sha256_bytes": "da4f8cf8b867d1683094846e3f71df086ae85857034545a967ef4088e70a4f3f",
+      "sha256_canonical_records": "70f71ed6b0b618b7f5b9ffea8fd0dc32ff4a632c8702f6f192650f506e03ee6b"
+    },
+    "test_enriched": {
+      "rows": 210,
+      "unique_origins": 210,
+      "sha256_bytes": "eb766a72dfc7b61a6b50a50c4495e756e034fcb8cf4144b8671b67ece9db30bd",
+      "sha256_canonical_records": "ba2ec87b5609b5193e44c984a8be1213acb694b7c4db796e18d001adbbdcf963"
+    }
+  },
+  "zero_origin_overlap": true,
+  "pixel_hash_checked": true,
+  "cross_split_exact_duplicates": 0,
+  "augmentation": "Read exact aug_tag from train_aug.csv; BORDER_REFLECT_101; no online random augmentation",
+  "test_enriched_note": "Held-out images from sources represented in training; not an unseen-source benchmark.",
+  "roi_pixel_fingerprint": "d417f645528f6978768a836bc2cfc4b1a1ac3e7f161f83cbf3a72be5b752dad3"
+}

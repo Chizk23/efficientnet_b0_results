@@ -1,0 +1,88 @@
+{
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "packages": {
+    "torch": "2.11.0+cu130",
+    "torchvision": "0.26.0+cu130",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "opencv-python-headless": "4.14.0.94",
+    "opencv-python": "4.14.0.94",
+    "scikit-learn": "1.6.1",
+    "matplotlib": "3.10.0"
+  },
+  "bundled_thop_version": "0.1.1.post2209072238",
+  "gpu": "Tesla T4",
+  "cuda": "13.0",
+  "cudnn": 92700,
+  "cpu_threads": 2,
+  "model": "torchvision MSF-EfficientNet-B0, MSF features [3,5,8], six-class head",
+  "pretrained": false,
+  "metric_units": "evaluation percent; training history fractions",
+  "config": {
+    "blur_aug": {
+      "enabled": false,
+      "prob": 0.0
+    },
+    "model_key": "msf_efficientnet_b0",
+    "msf": {
+      "indices": [
+        3,
+        5,
+        8
+      ],
+      "channels": [
+        40,
+        112,
+        1280
+      ],
+      "projection": 96,
+      "align": 14,
+      "fused_channels": 256,
+      "fusion_resolution": 14
+    },
+    "data_root": "",
+    "output_dir": "/kaggle/working/msf_efficientnet_b0_v5_results",
+    "support_dir": "/kaggle/working/msf_support",
+    "auto_download": false,
+    "seeds": [
+      42,
+      123,
+      2026
+    ],
+    "epochs": 80,
+    "early_stopping_patience": 0,
+    "batch_size": 32,
+    "num_workers": 0,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0005,
+    "warmup_epochs": 5,
+    "eta_min": 1e-05,
+    "label_smoothing": 0.05,
+    "grad_clip_norm": 2.0,
+    "dropout": 0.2,
+    "stochastic_depth_prob": 0.2,
+    "input_mode": "fusion_3ch",
+    "pretrained": false,
+    "amp": true,
+    "require_gpu": true,
+    "cache_images": true,
+    "resume": true,
+    "resume_dir": "",
+    "task": "train",
+    "max_session_hours": 8.0,
+    "progressive_stress": true,
+    "explainability": true,
+    "figures_dpi": 300,
+    "latency_gpu_warmup": 50,
+    "latency_gpu_runs": 200,
+    "latency_cpu_warmup": 10,
+    "latency_cpu_runs": 50,
+    "reference_checkpoints_dir": "",
+    "verify_content_hashes": true,
+    "strict_official_data": true,
+    "allow_test_data": false
+  },
+  "recipe_note": "Explicit intended warmup/cosine schedule; historical project scheduler execution not verified.",
+  "limitation": "Published reference scores were not reevaluated unless explicitly stated; GPU latency cannot be compared across hardware."
+}

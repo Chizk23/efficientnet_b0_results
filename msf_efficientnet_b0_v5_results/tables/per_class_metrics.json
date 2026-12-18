@@ -1,0 +1,1139 @@
+{
+  "note": "Precision/recall/F1 in percent; support is per-seed sample count.",
+  "rows": [
+    {
+      "seed": 42,
+      "split": "val",
+      "class_name": "crazing",
+      "precision": 98.21428571428571,
+      "recall": 96.49122807017544,
+      "f1": 97.34513274336283,
+      "support": 57
+    },
+    {
+      "seed": 42,
+      "split": "val",
+      "class_name": "inclusion",
+      "precision": 100.0,
+      "recall": 98.24561403508771,
+      "f1": 99.11504424778761,
+      "support": 57
+    },
+    {
+      "seed": 42,
+      "split": "val",
+      "class_name": "patches",
+      "precision": 100.0,
+      "recall": 94.73684210526315,
+      "f1": 97.2972972972973,
+      "support": 57
+    },
+    {
+      "seed": 42,
+      "split": "val",
+      "class_name": "pitted_surface",
+      "precision": 91.80327868852459,
+      "recall": 98.24561403508771,
+      "f1": 94.91525423728814,
+      "support": 57
+    },
+    {
+      "seed": 42,
+      "split": "val",
+      "class_name": "rolled-in_scale",
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "support": 57
+    },
+    {
+      "seed": 42,
+      "split": "val",
+      "class_name": "scratches",
+      "precision": 94.82758620689656,
+      "recall": 96.49122807017544,
+      "f1": 95.65217391304348,
+      "support": 57
+    },
+    {
+      "seed": 42,
+      "split": "test_neu_clean",
+      "class_name": "crazing",
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "support": 60
+    },
+    {
+      "seed": 42,
+      "split": "test_neu_clean",
+      "class_name": "inclusion",
+      "precision": 98.36065573770492,
+      "recall": 100.0,
+      "f1": 99.17355371900827,
+      "support": 60
+    },
+    {
+      "seed": 42,
+      "split": "test_neu_clean",
+      "class_name": "patches",
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "support": 60
+    },
+    {
+      "seed": 42,
+      "split": "test_neu_clean",
+      "class_name": "pitted_surface",
+      "precision": 100.0,
+      "recall": 98.33333333333333,
+      "f1": 99.15966386554622,
+      "support": 60
+    },
+    {
+      "seed": 42,
+      "split": "test_neu_clean",
+      "class_name": "rolled-in_scale",
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "support": 60
+    },
+    {
+      "seed": 42,
+      "split": "test_neu_clean",
+      "class_name": "scratches",
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "support": 60
+    },
+    {
+      "seed": 42,
+      "split": "test_enriched",
+      "class_name": "crazing",
+      "precision": 89.47368421052632,
+      "recall": 97.14285714285714,
+      "f1": 93.15068493150685,
+      "support": 35
+    },
+    {
+      "seed": 42,
+      "split": "test_enriched",
+      "class_name": "inclusion",
+      "precision": 97.14285714285714,
+      "recall": 97.14285714285714,
+      "f1": 97.14285714285714,
+      "support": 35
+    },
+    {
+      "seed": 42,
+      "split": "test_enriched",
+      "class_name": "patches",
+      "precision": 88.23529411764706,
+      "recall": 85.71428571428571,
+      "f1": 86.95652173913044,
+      "support": 35
+    },
+    {
+      "seed": 42,
+      "split": "test_enriched",
+      "class_name": "pitted_surface",
+      "precision": 85.29411764705883,
+      "recall": 82.85714285714286,
+      "f1": 84.05797101449275,
+      "support": 35
+    },
+    {
+      "seed": 42,
+      "split": "test_enriched",
+      "class_name": "rolled-in_scale",
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "support": 35
+    },
+    {
+      "seed": 42,
+      "split": "test_enriched",
+      "class_name": "scratches",
+      "precision": 76.47058823529412,
+      "recall": 74.28571428571429,
+      "f1": 75.36231884057972,
+      "support": 35
+    },
+    {
+      "seed": 42,
+      "split": "test_blur_7px",
+      "class_name": "crazing",
+      "precision": 100.0,
+      "recall": 28.333333333333332,
+      "f1": 44.15584415584416,
+      "support": 60
+    },
+    {
+      "seed": 42,
+      "split": "test_blur_7px",
+      "class_name": "inclusion",
+      "precision": 68.96551724137932,
+      "recall": 100.0,
+      "f1": 81.63265306122449,
+      "support": 60
+    },
+    {
+      "seed": 42,
+      "split": "test_blur_7px",
+      "class_name": "patches",
+      "precision": 100.0,
+      "recall": 93.33333333333333,
+      "f1": 96.55172413793103,
+      "support": 60
+    },
+    {
+      "seed": 42,
+      "split": "test_blur_7px",
+      "class_name": "pitted_surface",
+      "precision": 100.0,
+      "recall": 68.33333333333333,
+      "f1": 81.1881188118812,
+      "support": 60
+    },
+    {
+      "seed": 42,
+      "split": "test_blur_7px",
+      "class_name": "rolled-in_scale",
+      "precision": 58.252427184466015,
+      "recall": 100.0,
+      "f1": 73.61963190184049,
+      "support": 60
+    },
+    {
+      "seed": 42,
+      "split": "test_blur_7px",
+      "class_name": "scratches",
+      "precision": 100.0,
+      "recall": 93.33333333333333,
+      "f1": 96.55172413793103,
+      "support": 60
+    },
+    {
+      "seed": 42,
+      "split": "test_blur_11px",
+      "class_name": "crazing",
+      "precision": 100.0,
+      "recall": 1.6666666666666667,
+      "f1": 3.278688524590164,
+      "support": 60
+    },
+    {
+      "seed": 42,
+      "split": "test_blur_11px",
+      "class_name": "inclusion",
+      "precision": 41.0958904109589,
+      "recall": 100.0,
+      "f1": 58.252427184466015,
+      "support": 60
+    },
+    {
+      "seed": 42,
+      "split": "test_blur_11px",
+      "class_name": "patches",
+      "precision": 100.0,
+      "recall": 58.333333333333336,
+      "f1": 73.68421052631578,
+      "support": 60
+    },
+    {
+      "seed": 42,
+      "split": "test_blur_11px",
+      "class_name": "pitted_surface",
+      "precision": 92.3076923076923,
+      "recall": 20.0,
+      "f1": 32.87671232876712,
+      "support": 60
+    },
+    {
+      "seed": 42,
+      "split": "test_blur_11px",
+      "class_name": "rolled-in_scale",
+      "precision": 46.42857142857143,
+      "recall": 86.66666666666667,
+      "f1": 60.46511627906976,
+      "support": 60
+    },
+    {
+      "seed": 42,
+      "split": "test_blur_11px",
+      "class_name": "scratches",
+      "precision": 100.0,
+      "recall": 88.33333333333333,
+      "f1": 93.80530973451327,
+      "support": 60
+    },
+    {
+      "seed": 42,
+      "split": "test_glare",
+      "class_name": "crazing",
+      "precision": 98.33333333333333,
+      "recall": 98.33333333333333,
+      "f1": 98.33333333333333,
+      "support": 60
+    },
+    {
+      "seed": 42,
+      "split": "test_glare",
+      "class_name": "inclusion",
+      "precision": 96.7741935483871,
+      "recall": 100.0,
+      "f1": 98.36065573770492,
+      "support": 60
+    },
+    {
+      "seed": 42,
+      "split": "test_glare",
+      "class_name": "patches",
+      "precision": 98.33333333333333,
+      "recall": 98.33333333333333,
+      "f1": 98.33333333333333,
+      "support": 60
+    },
+    {
+      "seed": 42,
+      "split": "test_glare",
+      "class_name": "pitted_surface",
+      "precision": 100.0,
+      "recall": 96.66666666666667,
+      "f1": 98.30508474576271,
+      "support": 60
+    },
+    {
+      "seed": 42,
+      "split": "test_glare",
+      "class_name": "rolled-in_scale",
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "support": 60
+    },
+    {
+      "seed": 42,
+      "split": "test_glare",
+      "class_name": "scratches",
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "support": 60
+    },
+    {
+      "seed": 42,
+      "split": "test_blur",
+      "class_name": "crazing",
+      "precision": 100.0,
+      "recall": 15.0,
+      "f1": 26.08695652173913,
+      "support": 120
+    },
+    {
+      "seed": 42,
+      "split": "test_blur",
+      "class_name": "inclusion",
+      "precision": 51.50214592274678,
+      "recall": 100.0,
+      "f1": 67.98866855524079,
+      "support": 120
+    },
+    {
+      "seed": 42,
+      "split": "test_blur",
+      "class_name": "patches",
+      "precision": 100.0,
+      "recall": 75.83333333333333,
+      "f1": 86.25592417061611,
+      "support": 120
+    },
+    {
+      "seed": 42,
+      "split": "test_blur",
+      "class_name": "pitted_surface",
+      "precision": 98.14814814814815,
+      "recall": 44.166666666666664,
+      "f1": 60.91954022988506,
+      "support": 120
+    },
+    {
+      "seed": 42,
+      "split": "test_blur",
+      "class_name": "rolled-in_scale",
+      "precision": 52.093023255813954,
+      "recall": 93.33333333333333,
+      "f1": 66.86567164179105,
+      "support": 120
+    },
+    {
+      "seed": 42,
+      "split": "test_blur",
+      "class_name": "scratches",
+      "precision": 100.0,
+      "recall": 90.83333333333333,
+      "f1": 95.19650655021834,
+      "support": 120
+    },
+    {
+      "seed": 123,
+      "split": "val",
+      "class_name": "crazing",
+      "precision": 98.24561403508771,
+      "recall": 98.24561403508771,
+      "f1": 98.24561403508771,
+      "support": 57
+    },
+    {
+      "seed": 123,
+      "split": "val",
+      "class_name": "inclusion",
+      "precision": 98.21428571428571,
+      "recall": 96.49122807017544,
+      "f1": 97.34513274336283,
+      "support": 57
+    },
+    {
+      "seed": 123,
+      "split": "val",
+      "class_name": "patches",
+      "precision": 98.21428571428571,
+      "recall": 96.49122807017544,
+      "f1": 97.34513274336283,
+      "support": 57
+    },
+    {
+      "seed": 123,
+      "split": "val",
+      "class_name": "pitted_surface",
+      "precision": 94.91525423728814,
+      "recall": 98.24561403508771,
+      "f1": 96.55172413793103,
+      "support": 57
+    },
+    {
+      "seed": 123,
+      "split": "val",
+      "class_name": "rolled-in_scale",
+      "precision": 98.27586206896551,
+      "recall": 100.0,
+      "f1": 99.1304347826087,
+      "support": 57
+    },
+    {
+      "seed": 123,
+      "split": "val",
+      "class_name": "scratches",
+      "precision": 96.42857142857143,
+      "recall": 94.73684210526315,
+      "f1": 95.57522123893806,
+      "support": 57
+    },
+    {
+      "seed": 123,
+      "split": "test_neu_clean",
+      "class_name": "crazing",
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "support": 60
+    },
+    {
+      "seed": 123,
+      "split": "test_neu_clean",
+      "class_name": "inclusion",
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "support": 60
+    },
+    {
+      "seed": 123,
+      "split": "test_neu_clean",
+      "class_name": "patches",
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "support": 60
+    },
+    {
+      "seed": 123,
+      "split": "test_neu_clean",
+      "class_name": "pitted_surface",
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "support": 60
+    },
+    {
+      "seed": 123,
+      "split": "test_neu_clean",
+      "class_name": "rolled-in_scale",
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "support": 60
+    },
+    {
+      "seed": 123,
+      "split": "test_neu_clean",
+      "class_name": "scratches",
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "support": 60
+    },
+    {
+      "seed": 123,
+      "split": "test_enriched",
+      "class_name": "crazing",
+      "precision": 94.44444444444444,
+      "recall": 97.14285714285714,
+      "f1": 95.77464788732394,
+      "support": 35
+    },
+    {
+      "seed": 123,
+      "split": "test_enriched",
+      "class_name": "inclusion",
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "support": 35
+    },
+    {
+      "seed": 123,
+      "split": "test_enriched",
+      "class_name": "patches",
+      "precision": 88.23529411764706,
+      "recall": 85.71428571428571,
+      "f1": 86.95652173913044,
+      "support": 35
+    },
+    {
+      "seed": 123,
+      "split": "test_enriched",
+      "class_name": "pitted_surface",
+      "precision": 87.87878787878788,
+      "recall": 82.85714285714286,
+      "f1": 85.29411764705883,
+      "support": 35
+    },
+    {
+      "seed": 123,
+      "split": "test_enriched",
+      "class_name": "rolled-in_scale",
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "support": 35
+    },
+    {
+      "seed": 123,
+      "split": "test_enriched",
+      "class_name": "scratches",
+      "precision": 75.67567567567568,
+      "recall": 80.0,
+      "f1": 77.77777777777779,
+      "support": 35
+    },
+    {
+      "seed": 123,
+      "split": "test_blur_7px",
+      "class_name": "crazing",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 60
+    },
+    {
+      "seed": 123,
+      "split": "test_blur_7px",
+      "class_name": "inclusion",
+      "precision": 79.72972972972973,
+      "recall": 98.33333333333333,
+      "f1": 88.05970149253731,
+      "support": 60
+    },
+    {
+      "seed": 123,
+      "split": "test_blur_7px",
+      "class_name": "patches",
+      "precision": 100.0,
+      "recall": 80.0,
+      "f1": 88.88888888888889,
+      "support": 60
+    },
+    {
+      "seed": 123,
+      "split": "test_blur_7px",
+      "class_name": "pitted_surface",
+      "precision": 77.77777777777779,
+      "recall": 81.66666666666667,
+      "f1": 79.67479674796748,
+      "support": 60
+    },
+    {
+      "seed": 123,
+      "split": "test_blur_7px",
+      "class_name": "rolled-in_scale",
+      "precision": 50.847457627118644,
+      "recall": 100.0,
+      "f1": 67.41573033707866,
+      "support": 60
+    },
+    {
+      "seed": 123,
+      "split": "test_blur_7px",
+      "class_name": "scratches",
+      "precision": 100.0,
+      "recall": 95.0,
+      "f1": 97.43589743589743,
+      "support": 60
+    },
+    {
+      "seed": 123,
+      "split": "test_blur_11px",
+      "class_name": "crazing",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 60
+    },
+    {
+      "seed": 123,
+      "split": "test_blur_11px",
+      "class_name": "inclusion",
+      "precision": 40.97222222222222,
+      "recall": 98.33333333333333,
+      "f1": 57.84313725490197,
+      "support": 60
+    },
+    {
+      "seed": 123,
+      "split": "test_blur_11px",
+      "class_name": "patches",
+      "precision": 100.0,
+      "recall": 30.0,
+      "f1": 46.15384615384615,
+      "support": 60
+    },
+    {
+      "seed": 123,
+      "split": "test_blur_11px",
+      "class_name": "pitted_surface",
+      "precision": 55.26315789473685,
+      "recall": 35.0,
+      "f1": 42.857142857142854,
+      "support": 60
+    },
+    {
+      "seed": 123,
+      "split": "test_blur_11px",
+      "class_name": "rolled-in_scale",
+      "precision": 42.45283018867924,
+      "recall": 75.0,
+      "f1": 54.21686746987952,
+      "support": 60
+    },
+    {
+      "seed": 123,
+      "split": "test_blur_11px",
+      "class_name": "scratches",
+      "precision": 100.0,
+      "recall": 90.0,
+      "f1": 94.73684210526315,
+      "support": 60
+    },
+    {
+      "seed": 123,
+      "split": "test_glare",
+      "class_name": "crazing",
+      "precision": 98.33333333333333,
+      "recall": 98.33333333333333,
+      "f1": 98.33333333333333,
+      "support": 60
+    },
+    {
+      "seed": 123,
+      "split": "test_glare",
+      "class_name": "inclusion",
+      "precision": 100.0,
+      "recall": 95.0,
+      "f1": 97.43589743589743,
+      "support": 60
+    },
+    {
+      "seed": 123,
+      "split": "test_glare",
+      "class_name": "patches",
+      "precision": 98.33333333333333,
+      "recall": 98.33333333333333,
+      "f1": 98.33333333333333,
+      "support": 60
+    },
+    {
+      "seed": 123,
+      "split": "test_glare",
+      "class_name": "pitted_surface",
+      "precision": 93.75,
+      "recall": 100.0,
+      "f1": 96.7741935483871,
+      "support": 60
+    },
+    {
+      "seed": 123,
+      "split": "test_glare",
+      "class_name": "rolled-in_scale",
+      "precision": 100.0,
+      "recall": 98.33333333333333,
+      "f1": 99.15966386554622,
+      "support": 60
+    },
+    {
+      "seed": 123,
+      "split": "test_glare",
+      "class_name": "scratches",
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "support": 60
+    },
+    {
+      "seed": 123,
+      "split": "test_blur",
+      "class_name": "crazing",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 120
+    },
+    {
+      "seed": 123,
+      "split": "test_blur",
+      "class_name": "inclusion",
+      "precision": 54.12844036697248,
+      "recall": 98.33333333333333,
+      "f1": 69.8224852071006,
+      "support": 120
+    },
+    {
+      "seed": 123,
+      "split": "test_blur",
+      "class_name": "patches",
+      "precision": 100.0,
+      "recall": 55.00000000000001,
+      "f1": 70.96774193548387,
+      "support": 120
+    },
+    {
+      "seed": 123,
+      "split": "test_blur",
+      "class_name": "pitted_surface",
+      "precision": 69.3069306930693,
+      "recall": 58.333333333333336,
+      "f1": 63.348416289592755,
+      "support": 120
+    },
+    {
+      "seed": 123,
+      "split": "test_blur",
+      "class_name": "rolled-in_scale",
+      "precision": 46.875,
+      "recall": 87.5,
+      "f1": 61.04651162790697,
+      "support": 120
+    },
+    {
+      "seed": 123,
+      "split": "test_blur",
+      "class_name": "scratches",
+      "precision": 100.0,
+      "recall": 92.5,
+      "f1": 96.1038961038961,
+      "support": 120
+    },
+    {
+      "seed": 2026,
+      "split": "val",
+      "class_name": "crazing",
+      "precision": 93.33333333333333,
+      "recall": 98.24561403508771,
+      "f1": 95.72649572649573,
+      "support": 57
+    },
+    {
+      "seed": 2026,
+      "split": "val",
+      "class_name": "inclusion",
+      "precision": 100.0,
+      "recall": 98.24561403508771,
+      "f1": 99.11504424778761,
+      "support": 57
+    },
+    {
+      "seed": 2026,
+      "split": "val",
+      "class_name": "patches",
+      "precision": 98.18181818181819,
+      "recall": 94.73684210526315,
+      "f1": 96.42857142857143,
+      "support": 57
+    },
+    {
+      "seed": 2026,
+      "split": "val",
+      "class_name": "pitted_surface",
+      "precision": 96.55172413793103,
+      "recall": 98.24561403508771,
+      "f1": 97.3913043478261,
+      "support": 57
+    },
+    {
+      "seed": 2026,
+      "split": "val",
+      "class_name": "rolled-in_scale",
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "support": 57
+    },
+    {
+      "seed": 2026,
+      "split": "val",
+      "class_name": "scratches",
+      "precision": 98.21428571428571,
+      "recall": 96.49122807017544,
+      "f1": 97.34513274336283,
+      "support": 57
+    },
+    {
+      "seed": 2026,
+      "split": "test_neu_clean",
+      "class_name": "crazing",
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "support": 60
+    },
+    {
+      "seed": 2026,
+      "split": "test_neu_clean",
+      "class_name": "inclusion",
+      "precision": 98.36065573770492,
+      "recall": 100.0,
+      "f1": 99.17355371900827,
+      "support": 60
+    },
+    {
+      "seed": 2026,
+      "split": "test_neu_clean",
+      "class_name": "patches",
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "support": 60
+    },
+    {
+      "seed": 2026,
+      "split": "test_neu_clean",
+      "class_name": "pitted_surface",
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "support": 60
+    },
+    {
+      "seed": 2026,
+      "split": "test_neu_clean",
+      "class_name": "rolled-in_scale",
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "support": 60
+    },
+    {
+      "seed": 2026,
+      "split": "test_neu_clean",
+      "class_name": "scratches",
+      "precision": 100.0,
+      "recall": 98.33333333333333,
+      "f1": 99.15966386554622,
+      "support": 60
+    },
+    {
+      "seed": 2026,
+      "split": "test_enriched",
+      "class_name": "crazing",
+      "precision": 87.17948717948718,
+      "recall": 97.14285714285714,
+      "f1": 91.8918918918919,
+      "support": 35
+    },
+    {
+      "seed": 2026,
+      "split": "test_enriched",
+      "class_name": "inclusion",
+      "precision": 100.0,
+      "recall": 97.14285714285714,
+      "f1": 98.55072463768117,
+      "support": 35
+    },
+    {
+      "seed": 2026,
+      "split": "test_enriched",
+      "class_name": "patches",
+      "precision": 91.42857142857143,
+      "recall": 91.42857142857143,
+      "f1": 91.42857142857143,
+      "support": 35
+    },
+    {
+      "seed": 2026,
+      "split": "test_enriched",
+      "class_name": "pitted_surface",
+      "precision": 82.75862068965517,
+      "recall": 68.57142857142857,
+      "f1": 75.0,
+      "support": 35
+    },
+    {
+      "seed": 2026,
+      "split": "test_enriched",
+      "class_name": "rolled-in_scale",
+      "precision": 97.22222222222221,
+      "recall": 100.0,
+      "f1": 98.59154929577466,
+      "support": 35
+    },
+    {
+      "seed": 2026,
+      "split": "test_enriched",
+      "class_name": "scratches",
+      "precision": 75.67567567567568,
+      "recall": 80.0,
+      "f1": 77.77777777777779,
+      "support": 35
+    },
+    {
+      "seed": 2026,
+      "split": "test_blur_7px",
+      "class_name": "crazing",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 60
+    },
+    {
+      "seed": 2026,
+      "split": "test_blur_7px",
+      "class_name": "inclusion",
+      "precision": 72.28915662650603,
+      "recall": 100.0,
+      "f1": 83.91608391608392,
+      "support": 60
+    },
+    {
+      "seed": 2026,
+      "split": "test_blur_7px",
+      "class_name": "patches",
+      "precision": 100.0,
+      "recall": 83.33333333333334,
+      "f1": 90.9090909090909,
+      "support": 60
+    },
+    {
+      "seed": 2026,
+      "split": "test_blur_7px",
+      "class_name": "pitted_surface",
+      "precision": 85.45454545454545,
+      "recall": 78.33333333333333,
+      "f1": 81.73913043478261,
+      "support": 60
+    },
+    {
+      "seed": 2026,
+      "split": "test_blur_7px",
+      "class_name": "rolled-in_scale",
+      "precision": 52.17391304347826,
+      "recall": 100.0,
+      "f1": 68.57142857142857,
+      "support": 60
+    },
+    {
+      "seed": 2026,
+      "split": "test_blur_7px",
+      "class_name": "scratches",
+      "precision": 100.0,
+      "recall": 95.0,
+      "f1": 97.43589743589743,
+      "support": 60
+    },
+    {
+      "seed": 2026,
+      "split": "test_blur_11px",
+      "class_name": "crazing",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 60
+    },
+    {
+      "seed": 2026,
+      "split": "test_blur_11px",
+      "class_name": "inclusion",
+      "precision": 43.79562043795621,
+      "recall": 100.0,
+      "f1": 60.913705583756354,
+      "support": 60
+    },
+    {
+      "seed": 2026,
+      "split": "test_blur_11px",
+      "class_name": "patches",
+      "precision": 100.0,
+      "recall": 50.0,
+      "f1": 66.66666666666666,
+      "support": 60
+    },
+    {
+      "seed": 2026,
+      "split": "test_blur_11px",
+      "class_name": "pitted_surface",
+      "precision": 62.857142857142854,
+      "recall": 36.666666666666664,
+      "f1": 46.31578947368421,
+      "support": 60
+    },
+    {
+      "seed": 2026,
+      "split": "test_blur_11px",
+      "class_name": "rolled-in_scale",
+      "precision": 50.0,
+      "recall": 86.66666666666667,
+      "f1": 63.41463414634146,
+      "support": 60
+    },
+    {
+      "seed": 2026,
+      "split": "test_blur_11px",
+      "class_name": "scratches",
+      "precision": 100.0,
+      "recall": 90.0,
+      "f1": 94.73684210526315,
+      "support": 60
+    },
+    {
+      "seed": 2026,
+      "split": "test_glare",
+      "class_name": "crazing",
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "support": 60
+    },
+    {
+      "seed": 2026,
+      "split": "test_glare",
+      "class_name": "inclusion",
+      "precision": 98.33333333333333,
+      "recall": 98.33333333333333,
+      "f1": 98.33333333333333,
+      "support": 60
+    },
+    {
+      "seed": 2026,
+      "split": "test_glare",
+      "class_name": "patches",
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "support": 60
+    },
+    {
+      "seed": 2026,
+      "split": "test_glare",
+      "class_name": "pitted_surface",
+      "precision": 98.33333333333333,
+      "recall": 98.33333333333333,
+      "f1": 98.33333333333333,
+      "support": 60
+    },
+    {
+      "seed": 2026,
+      "split": "test_glare",
+      "class_name": "rolled-in_scale",
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "support": 60
+    },
+    {
+      "seed": 2026,
+      "split": "test_glare",
+      "class_name": "scratches",
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "support": 60
+    },
+    {
+      "seed": 2026,
+      "split": "test_blur",
+      "class_name": "crazing",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 120
+    },
+    {
+      "seed": 2026,
+      "split": "test_blur",
+      "class_name": "inclusion",
+      "precision": 54.54545454545454,
+      "recall": 100.0,
+      "f1": 70.58823529411765,
+      "support": 120
+    },
+    {
+      "seed": 2026,
+      "split": "test_blur",
+      "class_name": "patches",
+      "precision": 100.0,
+      "recall": 66.66666666666666,
+      "f1": 80.0,
+      "support": 120
+    },
+    {
+      "seed": 2026,
+      "split": "test_blur",
+      "class_name": "pitted_surface",
+      "precision": 76.66666666666667,
+      "recall": 57.49999999999999,
+      "f1": 65.71428571428571,
+      "support": 120
+    },
+    {
+      "seed": 2026,
+      "split": "test_blur",
+      "class_name": "rolled-in_scale",
+      "precision": 51.141552511415526,
+      "recall": 93.33333333333333,
+      "f1": 66.07669616519173,
+      "support": 120
+    },
+    {
+      "seed": 2026,
+      "split": "test_blur",
+      "class_name": "scratches",
+      "precision": 100.0,
+      "recall": 92.5,
+      "f1": 96.1038961038961,
+      "support": 120
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "blur_aug": {
+    "enabled": false,
+    "prob": 0.0
+  },
+  "model_key": "msf_efficientnet_b0",
+  "msf": {
+    "indices": [
+      3,
+      5,
+      8
+    ],
+    "channels": [
+      40,
+      112,
+      1280
+    ],
+    "projection": 96,
+    "align": 14,
+    "fused_channels": 256,
+    "fusion_resolution": 14
+  },
+  "data_root": "",
+  "output_dir": "/kaggle/working/msf_efficientnet_b0_v5_results",
+  "support_dir": "/kaggle/working/msf_support",
+  "auto_download": false,
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "epochs": 80,
+  "early_stopping_patience": 0,
+  "batch_size": 32,
+  "num_workers": 0,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0005,
+  "warmup_epochs": 5,
+  "eta_min": 1e-05,
+  "label_smoothing": 0.05,
+  "grad_clip_norm": 2.0,
+  "dropout": 0.2,
+  "stochastic_depth_prob": 0.2,
+  "input_mode": "fusion_3ch",
+  "pretrained": false,
+  "amp": true,
+  "require_gpu": true,
+  "cache_images": true,
+  "resume": true,
+  "resume_dir": "",
+  "task": "train",
+  "max_session_hours": 8.0,
+  "progressive_stress": true,
+  "explainability": true,
+  "figures_dpi": 300,
+  "latency_gpu_warmup": 50,
+  "latency_gpu_runs": 200,
+  "latency_cpu_warmup": 10,
+  "latency_cpu_runs": 50,
+  "reference_checkpoints_dir": "",
+  "verify_content_hashes": true,
+  "strict_official_data": true,
+  "allow_test_data": false,
+  "_data_fingerprint": "d417f645528f6978768a836bc2cfc4b1a1ac3e7f161f83cbf3a72be5b752dad3"
+}

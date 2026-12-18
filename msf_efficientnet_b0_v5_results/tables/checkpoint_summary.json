@@ -1,0 +1,32 @@
+{
+  "note": "",
+  "rows": [
+    {
+      "seed": 42,
+      "recorded_epochs": 80,
+      "best_epoch": 55,
+      "first_val_f1_95": 7,
+      "best_val_f1_pct": 97.38748373979655,
+      "final_train_loss": 0.2449963052706285,
+      "train_seconds": 2024.3650875570004
+    },
+    {
+      "seed": 123,
+      "recorded_epochs": 80,
+      "best_epoch": 55,
+      "first_val_f1_95": 8,
+      "best_val_f1_pct": 97.36554328021518,
+      "final_train_loss": 0.2451168208411245,
+      "train_seconds": 2016.7208522540009
+    },
+    {
+      "seed": 2026,
+      "recorded_epochs": 80,
+      "best_epoch": 71,
+      "first_val_f1_95": 7,
+      "best_val_f1_pct": 97.66775808234063,
+      "final_train_loss": 0.245134284062819,
+      "train_seconds": 2016.416718114997
+    }
+  ]
+}

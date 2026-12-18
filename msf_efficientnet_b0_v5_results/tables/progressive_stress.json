@@ -1,0 +1,236 @@
+{
+  "note": "",
+  "rows": [
+    {
+      "seed": 42,
+      "kind": "blur",
+      "severity": 0,
+      "macro_f1": 99.72220293075908,
+      "accuracy": 99.72222222222223
+    },
+    {
+      "seed": 42,
+      "kind": "blur",
+      "severity": 3,
+      "macro_f1": 99.44429008057794,
+      "accuracy": 99.44444444444444
+    },
+    {
+      "seed": 42,
+      "kind": "blur",
+      "severity": 5,
+      "macro_f1": 98.33089858293299,
+      "accuracy": 98.33333333333333
+    },
+    {
+      "seed": 42,
+      "kind": "blur",
+      "severity": 7,
+      "macro_f1": 78.9499493677754,
+      "accuracy": 80.55555555555556
+    },
+    {
+      "seed": 42,
+      "kind": "blur",
+      "severity": 9,
+      "macro_f1": 62.609998518059164,
+      "accuracy": 68.05555555555556
+    },
+    {
+      "seed": 42,
+      "kind": "blur",
+      "severity": 11,
+      "macro_f1": 53.72707742962035,
+      "accuracy": 59.166666666666664
+    },
+    {
+      "seed": 42,
+      "kind": "blur",
+      "severity": 15,
+      "macro_f1": 38.65388135405283,
+      "accuracy": 44.72222222222222
+    },
+    {
+      "seed": 42,
+      "kind": "glare",
+      "severity": 0,
+      "macro_f1": 99.72220293075908,
+      "accuracy": 99.72222222222223
+    },
+    {
+      "seed": 42,
+      "kind": "glare",
+      "severity": 0.2,
+      "macro_f1": 99.44440586151816,
+      "accuracy": 99.44444444444444
+    },
+    {
+      "seed": 42,
+      "kind": "glare",
+      "severity": 0.35,
+      "macro_f1": 98.88873452502237,
+      "accuracy": 98.88888888888889
+    },
+    {
+      "seed": 42,
+      "kind": "glare",
+      "severity": 0.5,
+      "macro_f1": 93.58595768271063,
+      "accuracy": 93.61111111111111
+    },
+    {
+      "seed": 123,
+      "kind": "blur",
+      "severity": 0,
+      "macro_f1": 100.0,
+      "accuracy": 100.0
+    },
+    {
+      "seed": 123,
+      "kind": "blur",
+      "severity": 3,
+      "macro_f1": 99.17095403684417,
+      "accuracy": 99.16666666666667
+    },
+    {
+      "seed": 123,
+      "kind": "blur",
+      "severity": 5,
+      "macro_f1": 86.98201154225389,
+      "accuracy": 88.05555555555556
+    },
+    {
+      "seed": 123,
+      "kind": "blur",
+      "severity": 7,
+      "macro_f1": 70.24583581706163,
+      "accuracy": 75.83333333333333
+    },
+    {
+      "seed": 123,
+      "kind": "blur",
+      "severity": 9,
+      "macro_f1": 59.062475969408915,
+      "accuracy": 64.72222222222223
+    },
+    {
+      "seed": 123,
+      "kind": "blur",
+      "severity": 11,
+      "macro_f1": 49.30130597350561,
+      "accuracy": 54.72222222222223
+    },
+    {
+      "seed": 123,
+      "kind": "blur",
+      "severity": 15,
+      "macro_f1": 35.51824913021917,
+      "accuracy": 41.66666666666667
+    },
+    {
+      "seed": 123,
+      "kind": "glare",
+      "severity": 0,
+      "macro_f1": 100.0,
+      "accuracy": 100.0
+    },
+    {
+      "seed": 123,
+      "kind": "glare",
+      "severity": 0.2,
+      "macro_f1": 99.72220293075908,
+      "accuracy": 99.72222222222223
+    },
+    {
+      "seed": 123,
+      "kind": "glare",
+      "severity": 0.35,
+      "macro_f1": 98.3394035860829,
+      "accuracy": 98.33333333333333
+    },
+    {
+      "seed": 123,
+      "kind": "glare",
+      "severity": 0.5,
+      "macro_f1": 86.88855497881177,
+      "accuracy": 87.22222222222223
+    },
+    {
+      "seed": 2026,
+      "kind": "blur",
+      "severity": 0,
+      "macro_f1": 99.72220293075908,
+      "accuracy": 99.72222222222223
+    },
+    {
+      "seed": 2026,
+      "kind": "blur",
+      "severity": 3,
+      "macro_f1": 98.89095399204417,
+      "accuracy": 98.88888888888889
+    },
+    {
+      "seed": 2026,
+      "kind": "blur",
+      "severity": 5,
+      "macro_f1": 85.2928710696286,
+      "accuracy": 87.22222222222223
+    },
+    {
+      "seed": 2026,
+      "kind": "blur",
+      "severity": 7,
+      "macro_f1": 70.4286052112139,
+      "accuracy": 76.11111111111111
+    },
+    {
+      "seed": 2026,
+      "kind": "blur",
+      "severity": 9,
+      "macro_f1": 64.68002467859463,
+      "accuracy": 70.27777777777777
+    },
+    {
+      "seed": 2026,
+      "kind": "blur",
+      "severity": 11,
+      "macro_f1": 55.341272995951975,
+      "accuracy": 60.55555555555555
+    },
+    {
+      "seed": 2026,
+      "kind": "blur",
+      "severity": 15,
+      "macro_f1": 39.49442449442449,
+      "accuracy": 44.44444444444444
+    },
+    {
+      "seed": 2026,
+      "kind": "glare",
+      "severity": 0,
+      "macro_f1": 99.72220293075908,
+      "accuracy": 99.72222222222223
+    },
+    {
+      "seed": 2026,
+      "kind": "glare",
+      "severity": 0.2,
+      "macro_f1": 99.72220293075908,
+      "accuracy": 99.72222222222223
+    },
+    {
+      "seed": 2026,
+      "kind": "glare",
+      "severity": 0.35,
+      "macro_f1": 99.44444444444444,
+      "accuracy": 99.44444444444444
+    },
+    {
+      "seed": 2026,
+      "kind": "glare",
+      "severity": 0.5,
+      "macro_f1": 94.12923456178808,
+      "accuracy": 94.16666666666667
+    }
+  ]
+}

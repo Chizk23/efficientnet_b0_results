@@ -1,0 +1,41 @@
+{
+  "note": "",
+  "rows": [
+    {
+      "seed": 123,
+      "origin_id": "neu_crazing_0001",
+      "true_class": "crazing",
+      "pred_class": "crazing"
+    },
+    {
+      "seed": 123,
+      "origin_id": "neu_inclusion_0003",
+      "true_class": "inclusion",
+      "pred_class": "inclusion"
+    },
+    {
+      "seed": 123,
+      "origin_id": "neu_patches_0000",
+      "true_class": "patches",
+      "pred_class": "patches"
+    },
+    {
+      "seed": 123,
+      "origin_id": "neu_pitted_surface_0000",
+      "true_class": "pitted_surface",
+      "pred_class": "pitted_surface"
+    },
+    {
+      "seed": 123,
+      "origin_id": "neu_rolled-in_scale_0001",
+      "true_class": "rolled-in_scale",
+      "pred_class": "rolled-in_scale"
+    },
+    {
+      "seed": 123,
+      "origin_id": "neu_scratches_0002",
+      "true_class": "scratches",
+      "pred_class": "scratches"
+    }
+  ]
+}

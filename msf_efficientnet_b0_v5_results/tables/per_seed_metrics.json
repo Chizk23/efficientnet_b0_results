@@ -1,0 +1,236 @@
+{
+  "note": "Percent units. Check provenance and seed count before comparison.",
+  "rows": [
+    {
+      "model": "MSF-EfficientNet-B0",
+      "seed": 42,
+      "split": "val",
+      "best_epoch": 55,
+      "num_samples": 342,
+      "accuracy": 97.36842105263158,
+      "macro_f1": 97.38748373979655,
+      "macro_precision": 97.47419176828447,
+      "macro_recall": 97.36842105263158
+    },
+    {
+      "model": "MSF-EfficientNet-B0",
+      "seed": 42,
+      "split": "test_neu_clean",
+      "best_epoch": 55,
+      "num_samples": 360,
+      "accuracy": 99.72222222222223,
+      "macro_f1": 99.72220293075908,
+      "macro_precision": 99.72677595628416,
+      "macro_recall": 99.72222222222223
+    },
+    {
+      "model": "MSF-EfficientNet-B0",
+      "seed": 42,
+      "split": "test_enriched",
+      "best_epoch": 55,
+      "num_samples": 210,
+      "accuracy": 89.52380952380953,
+      "macro_f1": 89.44505894476114,
+      "macro_precision": 89.4360902255639,
+      "macro_recall": 89.52380952380952
+    },
+    {
+      "model": "MSF-EfficientNet-B0",
+      "seed": 42,
+      "split": "test_blur_7px",
+      "best_epoch": 55,
+      "num_samples": 360,
+      "accuracy": 80.55555555555556,
+      "macro_f1": 78.9499493677754,
+      "macro_precision": 87.86965740430756,
+      "macro_recall": 80.55555555555557
+    },
+    {
+      "model": "MSF-EfficientNet-B0",
+      "seed": 42,
+      "split": "test_blur_11px",
+      "best_epoch": 55,
+      "num_samples": 360,
+      "accuracy": 59.166666666666664,
+      "macro_f1": 53.72707742962035,
+      "macro_precision": 79.97202569120377,
+      "macro_recall": 59.166666666666664
+    },
+    {
+      "model": "MSF-EfficientNet-B0",
+      "seed": 42,
+      "split": "test_glare",
+      "best_epoch": 55,
+      "num_samples": 360,
+      "accuracy": 98.88888888888889,
+      "macro_f1": 98.88873452502237,
+      "macro_precision": 98.9068100358423,
+      "macro_recall": 98.88888888888889
+    },
+    {
+      "model": "MSF-EfficientNet-B0",
+      "seed": 42,
+      "split": "test_blur",
+      "best_epoch": 55,
+      "num_samples": 720,
+      "accuracy": 69.86111111111111,
+      "macro_f1": 67.21887794491508,
+      "macro_precision": 83.62388622111814,
+      "macro_recall": 69.86111111111111
+    },
+    {
+      "model": "MSF-EfficientNet-B0",
+      "seed": 123,
+      "split": "val",
+      "best_epoch": 55,
+      "num_samples": 342,
+      "accuracy": 97.36842105263158,
+      "macro_f1": 97.36554328021518,
+      "macro_precision": 97.38231219974737,
+      "macro_recall": 97.36842105263158
+    },
+    {
+      "model": "MSF-EfficientNet-B0",
+      "seed": 123,
+      "split": "test_neu_clean",
+      "best_epoch": 55,
+      "num_samples": 360,
+      "accuracy": 100.0,
+      "macro_f1": 100.0,
+      "macro_precision": 100.0,
+      "macro_recall": 100.0
+    },
+    {
+      "model": "MSF-EfficientNet-B0",
+      "seed": 123,
+      "split": "test_enriched",
+      "best_epoch": 55,
+      "num_samples": 210,
+      "accuracy": 90.95238095238095,
+      "macro_f1": 90.96717750854849,
+      "macro_precision": 91.03903368609251,
+      "macro_recall": 90.95238095238095
+    },
+    {
+      "model": "MSF-EfficientNet-B0",
+      "seed": 123,
+      "split": "test_blur_7px",
+      "best_epoch": 55,
+      "num_samples": 360,
+      "accuracy": 75.83333333333333,
+      "macro_f1": 70.24583581706163,
+      "macro_precision": 68.05916085577103,
+      "macro_recall": 75.83333333333333
+    },
+    {
+      "model": "MSF-EfficientNet-B0",
+      "seed": 123,
+      "split": "test_blur_11px",
+      "best_epoch": 55,
+      "num_samples": 360,
+      "accuracy": 54.72222222222223,
+      "macro_f1": 49.30130597350561,
+      "macro_precision": 56.44803505093973,
+      "macro_recall": 54.722222222222214
+    },
+    {
+      "model": "MSF-EfficientNet-B0",
+      "seed": 123,
+      "split": "test_glare",
+      "best_epoch": 55,
+      "num_samples": 360,
+      "accuracy": 98.33333333333333,
+      "macro_f1": 98.3394035860829,
+      "macro_precision": 98.40277777777779,
+      "macro_recall": 98.33333333333333
+    },
+    {
+      "model": "MSF-EfficientNet-B0",
+      "seed": 123,
+      "split": "test_blur",
+      "best_epoch": 55,
+      "num_samples": 720,
+      "accuracy": 65.27777777777779,
+      "macro_f1": 60.214841860663384,
+      "macro_precision": 61.71839517667364,
+      "macro_recall": 65.27777777777779
+    },
+    {
+      "model": "MSF-EfficientNet-B0",
+      "seed": 2026,
+      "split": "val",
+      "best_epoch": 71,
+      "num_samples": 342,
+      "accuracy": 97.6608187134503,
+      "macro_f1": 97.66775808234063,
+      "macro_precision": 97.71352689456137,
+      "macro_recall": 97.66081871345028
+    },
+    {
+      "model": "MSF-EfficientNet-B0",
+      "seed": 2026,
+      "split": "test_neu_clean",
+      "best_epoch": 71,
+      "num_samples": 360,
+      "accuracy": 99.72222222222223,
+      "macro_f1": 99.72220293075908,
+      "macro_precision": 99.72677595628416,
+      "macro_recall": 99.72222222222223
+    },
+    {
+      "model": "MSF-EfficientNet-B0",
+      "seed": 2026,
+      "split": "test_enriched",
+      "best_epoch": 71,
+      "num_samples": 210,
+      "accuracy": 89.04761904761904,
+      "macro_f1": 88.87341917194948,
+      "macro_precision": 89.04409619926862,
+      "macro_recall": 89.04761904761904
+    },
+    {
+      "model": "MSF-EfficientNet-B0",
+      "seed": 2026,
+      "split": "test_blur_7px",
+      "best_epoch": 71,
+      "num_samples": 360,
+      "accuracy": 76.11111111111111,
+      "macro_f1": 70.4286052112139,
+      "macro_precision": 68.31960252075496,
+      "macro_recall": 76.11111111111111
+    },
+    {
+      "model": "MSF-EfficientNet-B0",
+      "seed": 2026,
+      "split": "test_blur_11px",
+      "best_epoch": 71,
+      "num_samples": 360,
+      "accuracy": 60.55555555555555,
+      "macro_f1": 55.341272995951975,
+      "macro_precision": 59.44212721584984,
+      "macro_recall": 60.55555555555555
+    },
+    {
+      "model": "MSF-EfficientNet-B0",
+      "seed": 2026,
+      "split": "test_glare",
+      "best_epoch": 71,
+      "num_samples": 360,
+      "accuracy": 99.44444444444444,
+      "macro_f1": 99.44444444444444,
+      "macro_precision": 99.44444444444444,
+      "macro_recall": 99.44444444444444
+    },
+    {
+      "model": "MSF-EfficientNet-B0",
+      "seed": 2026,
+      "split": "test_blur",
+      "best_epoch": 71,
+      "num_samples": 720,
+      "accuracy": 68.33333333333333,
+      "macro_f1": 63.080518879581874,
+      "macro_precision": 63.72561228725612,
+      "macro_recall": 68.33333333333333
+    }
+  ]
+}

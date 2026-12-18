@@ -1,0 +1,34 @@
+
+
+| split | class_name | count |
+| --- | --- | --- |
+| train_raw | crazing | 323 |
+| train_raw | inclusion | 323 |
+| train_raw | patches | 323 |
+| train_raw | pitted_surface | 323 |
+| train_raw | rolled-in_scale | 323 |
+| train_raw | scratches | 323 |
+| train_aug | crazing | 1100 |
+| train_aug | inclusion | 1100 |
+| train_aug | patches | 1100 |
+| train_aug | pitted_surface | 1100 |
+| train_aug | rolled-in_scale | 1100 |
+| train_aug | scratches | 1100 |
+| val | crazing | 57 |
+| val | inclusion | 57 |
+| val | patches | 57 |
+| val | pitted_surface | 57 |
+| val | rolled-in_scale | 57 |
+| val | scratches | 57 |
+| test_neu_clean | crazing | 60 |
+| test_neu_clean | inclusion | 60 |
+| test_neu_clean | patches | 60 |
+| test_neu_clean | pitted_surface | 60 |
+| test_neu_clean | rolled-in_scale | 60 |
+| test_neu_clean | scratches | 60 |
+| test_enriched | crazing | 35 |
+| test_enriched | inclusion | 35 |
+| test_enriched | patches | 35 |
+| test_enriched | pitted_surface | 35 |
+| test_enriched | rolled-in_scale | 35 |
+| test_enriched | scratches | 35 |
